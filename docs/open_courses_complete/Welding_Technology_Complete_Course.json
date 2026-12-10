@@ -1,0 +1,3976 @@
+{
+  "code": "WELDING_TECHNOLOGY_CERTIFICATION_PREPARATION_PROGRAM",
+  "slug": "welding-technology-certification-preparation-program",
+  "name": "Welding Technology Certification Preparation Program",
+  "duration_weeks": 24,
+  "module_count": 12,
+  "phase_count": 0,
+  "structure": {
+    "delivery": "Online, Hybrid, or Instructor-Led",
+    "weekly_time_commitment": "6–8 Hours",
+    "mastery_standard": "80%"
+  },
+  "program_overview": [
+    "Welding Technology Certification Preparation Program",
+    "24-Week Online Welding Technology Program",
+    "Learn. Weld. Inspect. Certify.",
+    "Program Summary",
+    "The Welding Technology Certification Preparation Program is a comprehensive 24-week online workforce development course designed to prepare students for careers in welding and metal fabrication while equipping them with the technical knowledge and practical skills needed to successfully complete nationally recognized welding certification examinations.",
+    "The curriculum aligns with industry expectations and prepares students for certifications and assessments offered through organizations such as:",
+    "American Welding Society (AWS) Certified Welder (CW) Program",
+    "AWS Certified Welding Inspector (Foundational Knowledge)",
+    "NCCER Welding Levels 1–4",
+    "American Society of Mechanical Engineers (ASME) Welding Standards",
+    "Employer and apprenticeship welding qualification tests",
+    "Through interactive instruction, virtual welding laboratories, welding simulations, AI-powered coaching, quizzes, module tests, and comprehensive practice examinations, students develop the competencies required to safely perform welding operations, interpret welding blueprints, inspect weld quality, troubleshoot defects, and enter the welding workforce with confidence.",
+    "Program Learning Outcomes",
+    "Upon successful completion of this program, students will be able to:",
+    "Demonstrate safe welding practices and OSHA compliance.",
+    "Identify welding tools, equipment, and personal protective equipment (PPE).",
+    "Explain the principles of metallurgy and metal fabrication.",
+    "Read and interpret welding symbols, blueprints, and fabrication drawings.",
+    "Perform Shielded Metal Arc Welding (SMAW), Gas Metal Arc Welding (GMAW/MIG), Gas Tungsten Arc Welding (GTAW/TIG), and Flux-Cored Arc Welding (FCAW) concepts.",
+    "Prepare, weld, inspect, and troubleshoot welded joints.",
+    "Understand welding codes, quality standards, and inspection procedures.",
+    "Perform basic cutting processes using oxy-fuel and plasma equipment.",
+    "Apply mathematics used in welding fabrication and layout.",
+    "Prepare for national welding certification examinations.",
+    "Program Structure",
+    "Program Length: 24 Weeks",
+    "Delivery Format: Online, Hybrid, or Instructor-Led",
+    "Weekly Commitment: 6–8 Hours",
+    "Instructional Modules: 12 (2 Weeks Each)",
+    "Required Mastery: 80%",
+    "Weekly Learning Model",
+    "Each week includes:",
+    "Instructor Overview",
+    "Weekly Learning Objectives",
+    "Welding Vocabulary"
+  ],
+  "program_learning_outcomes": [
+    "Demonstrate safe welding practices and OSHA compliance.",
+    "Identify welding tools, equipment, and personal protective equipment (PPE).",
+    "Explain the principles of metallurgy and metal fabrication.",
+    "Read and interpret welding symbols, blueprints, and fabrication drawings.",
+    "Perform Shielded Metal Arc Welding (SMAW), Gas Metal Arc Welding (GMAW/MIG), Gas Tungsten Arc Welding (GTAW/TIG), and Flux-Cored Arc Welding (FCAW) concepts.",
+    "Prepare, weld, inspect, and troubleshoot welded joints.",
+    "Understand welding codes, quality standards, and inspection procedures.",
+    "Perform basic cutting processes using oxy-fuel and plasma equipment.",
+    "Apply mathematics used in welding fabrication and layout.",
+    "Prepare for national welding certification examinations."
+  ],
+  "phases": [],
+  "modules": [
+    {
+      "module_number": 1,
+      "title": "Introduction to Welding Technology",
+      "week_start": 1,
+      "week_end": 2,
+      "description": "Students are introduced to the welding industry, career pathways, and — above all — the safety practices that make every later activity possible. They learn to identify hazards, select and use personal protective equipment, keep a safe shop, recognize the major welding processes and equipment, and act with professional ethics.",
+      "topics": [
+        "Introduction to Welding Technology",
+        "Welding Industry Overview",
+        "Career Opportunities",
+        "OSHA Safety Standards",
+        "PPE",
+        "Welding Shop Safety",
+        "Welding Equipment",
+        "Welding Ethics",
+        "Introduction to Welding Processes",
+        "Safety Inspection and Tool Identification",
+        "10 Questions",
+        "25 Questions"
+      ],
+      "labs_and_practical_activities": [
+        "Virtual Lab"
+      ],
+      "assessments": [
+        "Quiz",
+        "Module Test"
+      ],
+      "source_content": [
+        "Module 1 (Weeks 1–2)",
+        "Introduction to Welding Technology",
+        "Topics",
+        "Welding Industry Overview",
+        "Career Opportunities",
+        "OSHA Safety Standards",
+        "PPE",
+        "Welding Shop Safety",
+        "Welding Equipment",
+        "Welding Ethics",
+        "Introduction to Welding Processes",
+        "Virtual Lab",
+        "Safety Inspection and Tool Identification",
+        "Quiz",
+        "10 Questions",
+        "Module Test",
+        "25 Questions"
+      ],
+      "weeks": [
+        {
+          "week_number": 1,
+          "title": "Welding Safety, PPE & the Welding Industry",
+          "module_number": 1,
+          "weekly_focus_explicit": true,
+          "quiz_title": null,
+          "weekly_quiz": {
+            "title": "Welding Safety, PPE & the Welding Industry",
+            "question_count": 10,
+            "questions": [
+              {
+                "q": "Which U.S. agency sets and enforces workplace safety standards that apply to welding?",
+                "options": [
+                  "AWS",
+                  "OSHA",
+                  "EPA",
+                  "ASME"
+                ],
+                "answer": "B",
+                "explanation": "OSHA (Occupational Safety and Health Administration) sets and enforces workplace safety standards."
+              },
+              {
+                "q": "'Arc eye' is caused primarily by exposure to:",
+                "options": [
+                  "Welding fumes",
+                  "Electric shock",
+                  "Ultraviolet light from the arc",
+                  "Hot slag"
+                ],
+                "answer": "C",
+                "explanation": "Arc eye is a flash burn of the eye caused by ultraviolet radiation from the welding arc."
+              },
+              {
+                "q": "A typical lens shade for arc welding is about:",
+                "options": [
+                  "Shade 3–5",
+                  "Shade 10–13",
+                  "Shade 1–2",
+                  "No shade needed"
+                ],
+                "answer": "B",
+                "explanation": "Arc welding generally requires roughly shade 10–13 depending on amperage and process."
+              },
+              {
+                "q": "Which clothing is UNSAFE for welding?",
+                "options": [
+                  "Flame-resistant cotton",
+                  "Leather jacket",
+                  "Synthetic polyester shirt",
+                  "Welding leathers"
+                ],
+                "answer": "C",
+                "explanation": "Synthetic fabrics like polyester can melt onto the skin; natural FR fibers or leather are required."
+              },
+              {
+                "q": "Compressed-gas cylinders should be stored:",
+                "options": [
+                  "Lying down, unsecured",
+                  "Upright and secured with caps on",
+                  "Near oil for lubrication",
+                  "In sealed, unventilated lockers"
+                ],
+                "answer": "B",
+                "explanation": "Cylinders are stored upright, secured, with valve protection caps on; oxygen kept away from oil and fuel gas."
+              },
+              {
+                "q": "The cloud of smoke rising from a weld is called the:",
+                "options": [
+                  "Arc flash",
+                  "Fume plume",
+                  "Slag line",
+                  "Heat-affected zone"
+                ],
+                "answer": "B",
+                "explanation": "The fume plume contains metal oxides and gases that should not be inhaled."
+              },
+              {
+                "q": "Which organization publishes widely used welding codes and certifications?",
+                "options": [
+                  "OSHA",
+                  "EPA",
+                  "AWS (American Welding Society)",
+                  "FDA"
+                ],
+                "answer": "C",
+                "explanation": "The American Welding Society (AWS) publishes codes and welder certification standards."
+              },
+              {
+                "q": "Oxygen must be kept away from oil and grease because oxygen:",
+                "options": [
+                  "Is flammable itself",
+                  "Accelerates combustion violently",
+                  "Freezes the regulator",
+                  "Has no effect"
+                ],
+                "answer": "B",
+                "explanation": "Oxygen is an oxidizer; with oil/grease under pressure it can cause violent ignition."
+              },
+              {
+                "q": "Best practice for the fume plume is to:",
+                "options": [
+                  "Breathe it to check the metal",
+                  "Keep your head out of it and use ventilation",
+                  "Ignore it outdoors always",
+                  "Blow it toward coworkers"
+                ],
+                "answer": "B",
+                "explanation": "Keep your head out of the plume and use ventilation or local exhaust to remove fumes."
+              },
+              {
+                "q": "A one-minute pre-use inspection of welding equipment mainly helps to:",
+                "options": [
+                  "Speed up welding",
+                  "Prevent shock, arcing and fire from damaged gear",
+                  "Darken the lens",
+                  "Remove slag"
+                ],
+                "answer": "B",
+                "explanation": "Inspecting cables, lenses and connections first catches damage that could cause shock or fire."
+              }
+            ]
+          },
+          "content_source": "authored_full",
+          "warm_up": [
+            {
+              "q": "Name the five main hazard groups in welding.",
+              "a": "Arc radiation (light/heat), electric shock, fumes and gases, fire and explosion, and compressed gases."
+            },
+            {
+              "q": "What does PPE stand for, and name three items used in arc welding.",
+              "a": "Personal protective equipment; e.g., welding helmet, FR gloves, FR jacket (also safety glasses, boots)."
+            },
+            {
+              "q": "Why should you never look at a welding arc with unprotected eyes?",
+              "a": "The arc gives off intense UV/IR light that causes a painful flash burn called 'arc eye.'"
+            },
+            {
+              "q": "How should compressed-gas cylinders be stored?",
+              "a": "Upright and secured (chained), with valve caps on, oxygen kept away from fuel gases and oil."
+            },
+            {
+              "q": "Give one reason good housekeeping improves safety.",
+              "a": "It removes combustible clutter and trip hazards, preventing fires and falls (any reasonable answer)."
+            }
+          ],
+          "instructor_overview": "Welcome to welding. Before we strike a single arc, we master safety — because welding involves intense heat, light, electricity, fumes and pressurized gases. This week you will learn what welders do, where they work, and how to protect yourself and others every time you enter the shop.",
+          "learning_objectives": [
+            "Describe the welding industry and at least five career pathways for certified welders.",
+            "Explain the purpose of OSHA and identify key welding-related hazards.",
+            "Select the correct PPE for arc welding and explain what each item protects against.",
+            "Identify the hazards of arc radiation, electric shock, fumes, fire and compressed gas.",
+            "Describe safe housekeeping and ventilation practices in a welding shop."
+          ],
+          "lesson_content": {
+            "topics": [
+              "Welding industry overview",
+              "Career opportunities",
+              "OSHA safety standards",
+              "PPE",
+              "Welding shop safety",
+              "Arc radiation",
+              "Electric shock",
+              "Welding fumes",
+              "Fire and explosion hazards",
+              "Compressed-gas safety",
+              "Ventilation",
+              "Housekeeping"
+            ],
+            "lessons": [
+              "##The welding industry",
+              "Welding is one of the most essential skilled trades in the world. Almost everything built from metal — buildings, bridges, ships, pipelines, cars, aircraft, farm equipment and pressure vessels — depends on welders. The industry divides broadly into construction and structural welding, manufacturing and fabrication, pipe and pipeline welding, shipbuilding, and specialized fields such as aerospace and underwater welding.",
+              "Career pathways are strong. A trained welder can work as a production welder, structural or pipe welder, fabricator, welding inspector, welding supervisor, or eventually a welding engineer or shop owner. Certification — proving your skill against a code such as those published by the American Welding Society (AWS) — raises both opportunity and pay.",
+              "##Why safety comes first",
+              "Welding exposes you to five main hazard groups: intense light and heat from the arc, electric shock, toxic fumes and gases, fire and explosion, and compressed gases. OSHA requires employers to control these hazards, but your personal habits are the real safeguard.",
+              "The welding arc gives off ultraviolet and infrared radiation far stronger than sunlight. Looking at it unprotected causes ‘arc eye,’ a painful flash burn, and it burns exposed skin like a severe sunburn. Always use a helmet with the correct shade lens (commonly shade 10–13 for arc welding) and cover all skin.",
+              "##Personal protective equipment (PPE)",
+              "Core arc-welding PPE includes: an auto-darkening or fixed-shade welding helmet; safety glasses underneath; flame-resistant gloves (gauntlet style); a flame-resistant jacket or leathers; long natural-fiber or FR clothing with no frayed cuffs; leather boots; and hearing protection where needed. Never wear synthetic clothing that can melt, and keep pockets and cuffs closed so sparks cannot lodge in them.",
+              "##Shop, fire and gas safety",
+              "Welding and cutting produce sparks and hot metal that travel farther than most people expect. Keep a fire extinguisher nearby, remove or shield combustibles, and know your shop's hot-work rules. Compressed-gas cylinders must be stored upright, chained or secured, with valve caps on when not in use, and oxygen kept well away from fuel gases and oil. Good ventilation removes the fume plume — never put your head directly in the rising smoke.",
+              "##Housekeeping and inspection",
+              "A clean shop is a safe shop. Keep cables and hoses off walkways, return tools to their place, and inspect equipment before use: look for damaged cables, cracked helmet lenses, frayed leads, and leaking hose connections. A one-minute inspection prevents most accidents."
+            ]
+          },
+          "vocabulary": [
+            {
+              "term": "Welding",
+              "definition": "A process that joins metals permanently by melting and fusing them together, usually with added filler metal."
+            },
+            {
+              "term": "OSHA",
+              "definition": "The Occupational Safety and Health Administration, the U.S. agency that sets and enforces workplace safety standards."
+            },
+            {
+              "term": "PPE",
+              "definition": "Personal protective equipment — gear such as a welding helmet, gloves and jacket worn to protect the welder from hazards."
+            },
+            {
+              "term": "Arc flash",
+              "definition": "The intense ultraviolet and infrared light produced by a welding arc that can burn skin and eyes (‘arc eye’)."
+            },
+            {
+              "term": "Arc eye / flash burn",
+              "definition": "A painful burn of the eye's surface caused by exposure to ultraviolet light from a welding arc."
+            },
+            {
+              "term": "Shade number",
+              "definition": "A rating of how dark a welding lens is; higher numbers block more light (arc welding typically uses shade 10–13)."
+            },
+            {
+              "term": "Fume plume",
+              "definition": "The cloud of metal oxides and gases rising from a weld, which must not be breathed in."
+            },
+            {
+              "term": "Ventilation",
+              "definition": "The movement of fresh air through the work area to remove welding fumes and gases."
+            },
+            {
+              "term": "Flashback",
+              "definition": "A dangerous condition in oxy-fuel work where the flame burns back into the torch or hoses."
+            },
+            {
+              "term": "Housekeeping",
+              "definition": "Keeping the work area clean, organized and free of combustible clutter to prevent fires and accidents."
+            }
+          ],
+          "practice": [
+            {
+              "q": "A welder will arc weld steel plate indoors. List the PPE they should put on and the hazard each item addresses.",
+              "a": "Helmet with correct shade lens (arc radiation/eyes), safety glasses (impact/light), FR gloves (heat/sparks/shock), FR jacket and long FR clothing (burns/sparks), leather boots (hot metal), ventilation/respirator as needed (fumes)."
+            },
+            {
+              "q": "Explain why oxygen cylinders must be kept away from oil and grease.",
+              "a": "Oxygen greatly accelerates combustion; oil or grease in contact with high-pressure oxygen can ignite violently."
+            },
+            {
+              "q": "A shade 5 lens is available — is it suitable for arc welding? Why or why not?",
+              "a": "No. Shade 5 is far too light for arc welding; it will not protect the eyes from arc UV/IR. Arc welding needs roughly shade 10–13."
+            },
+            {
+              "q": "Describe a safe response if a fire starts from welding sparks hitting a rag.",
+              "a": "Stop welding, alert others, use the nearby fire extinguisher on the small fire, and follow the shop's hot-work/emergency procedure; call for help if it grows."
+            },
+            {
+              "q": "Why is pre-use inspection of welding cables important?",
+              "a": "Damaged or frayed cables can cause electric shock, arcing, or equipment failure; inspecting first prevents injury."
+            }
+          ],
+          "assignment": "Write a one-page welding-shop safety plan for your own work area. Identify at least six hazards you expect to encounter, list the PPE and controls for each, and describe your pre-use equipment inspection checklist. Then find one real welding job posting online and summarize the certifications or skills it requires.",
+          "components": [
+            "warm_up",
+            "instructor_overview",
+            "learning_objectives",
+            "lesson_content",
+            "vocabulary",
+            "practice",
+            "assignment",
+            "weekly_quiz"
+          ]
+        },
+        {
+          "week_number": 2,
+          "title": "Welding Processes, Equipment & Professional Ethics",
+          "module_number": 1,
+          "weekly_focus_explicit": true,
+          "quiz_title": null,
+          "weekly_quiz": {
+            "title": "Welding Processes, Equipment & Professional Ethics",
+            "question_count": 10,
+            "questions": [
+              {
+                "q": "Which process is commonly called 'stick' welding?",
+                "options": [
+                  "GMAW",
+                  "GTAW",
+                  "SMAW",
+                  "FCAW"
+                ],
+                "answer": "C",
+                "explanation": "SMAW (Shielded Metal Arc Welding) is known as 'stick' welding."
+              },
+              {
+                "q": "Which process uses a non-consumable electrode?",
+                "options": [
+                  "SMAW",
+                  "GMAW",
+                  "GTAW",
+                  "FCAW"
+                ],
+                "answer": "C",
+                "explanation": "GTAW/TIG uses a non-consumable tungsten electrode; filler is added separately."
+              },
+              {
+                "q": "'MIG' welding is another name for:",
+                "options": [
+                  "SMAW",
+                  "GMAW",
+                  "GTAW",
+                  "Oxy-fuel"
+                ],
+                "answer": "B",
+                "explanation": "GMAW (Gas Metal Arc Welding) is commonly called MIG."
+              },
+              {
+                "q": "Which process generally works best outdoors in wind?",
+                "options": [
+                  "GMAW/MIG",
+                  "GTAW/TIG",
+                  "SMAW or self-shielded FCAW",
+                  "All equally"
+                ],
+                "answer": "C",
+                "explanation": "SMAW and self-shielded FCAW use flux for shielding, so wind does not blow protection away."
+              },
+              {
+                "q": "In a welding circuit, the arc forms between the electrode and the:",
+                "options": [
+                  "Power cord",
+                  "Workpiece",
+                  "Gas bottle",
+                  "Helmet"
+                ],
+                "answer": "B",
+                "explanation": "The arc forms between the electrode and the workpiece, melting the metal."
+              },
+              {
+                "q": "Flux-cored wire (FCAW) is best described as:",
+                "options": [
+                  "A solid wire",
+                  "A tubular wire filled with flux",
+                  "A tungsten rod",
+                  "A coated stick"
+                ],
+                "answer": "B",
+                "explanation": "FCAW uses a hollow (tubular) wire filled with flux."
+              },
+              {
+                "q": "Duty cycle refers to:",
+                "options": [
+                  "How long an electrode lasts",
+                  "How long a machine can run at an amperage in 10 minutes without overheating",
+                  "The shade of the lens",
+                  "The weld's strength"
+                ],
+                "answer": "B",
+                "explanation": "Duty cycle is the percent of a 10-minute period a machine can weld at a given amperage."
+              },
+              {
+                "q": "Which tools are used to remove slag after SMAW?",
+                "options": [
+                  "Chipping hammer and wire brush",
+                  "Pliers and tape",
+                  "Grinder and paint",
+                  "Torch and striker"
+                ],
+                "answer": "A",
+                "explanation": "A chipping hammer breaks slag and a wire brush cleans the bead."
+              },
+              {
+                "q": "Professional welding ethics most importantly requires that you:",
+                "options": [
+                  "Weld fastest",
+                  "Weld to the procedure even when unsupervised",
+                  "Hide defects",
+                  "Skip hidden passes"
+                ],
+                "answer": "B",
+                "explanation": "Ethics means following the specified procedure and reporting defects honestly, even on hidden work."
+              },
+              {
+                "q": "Which process is most precise for thin aluminum and stainless steel?",
+                "options": [
+                  "SMAW",
+                  "FCAW",
+                  "GTAW/TIG",
+                  "Oxy-fuel"
+                ],
+                "answer": "C",
+                "explanation": "GTAW/TIG offers the fine heat control needed for thin aluminum and stainless."
+              }
+            ]
+          },
+          "content_source": "authored_full",
+          "warm_up": [
+            {
+              "q": "Name the four major arc welding processes.",
+              "a": "SMAW (stick), GMAW/MIG, GTAW/TIG, and FCAW (flux-cored)."
+            },
+            {
+              "q": "What is the difference between a consumable and a non-consumable electrode?",
+              "a": "A consumable electrode melts into the weld; a non-consumable one (tungsten in TIG) does not."
+            },
+            {
+              "q": "Which process is known as the most precise, especially for aluminum and stainless?",
+              "a": "GTAW / TIG."
+            },
+            {
+              "q": "What does a machine's duty cycle tell you?",
+              "a": "The percentage of a 10-minute period it can run at a given amperage without overheating."
+            },
+            {
+              "q": "Give one example of professional ethics in welding.",
+              "a": "Welding to the specified procedure even when unsupervised, or reporting a defect honestly (any reasonable answer)."
+            }
+          ],
+          "instructor_overview": "This week you meet the four major arc welding processes you will learn to run in this course — SMAW, GMAW, GTAW and FCAW — plus the basic equipment that makes them work. You will also learn what it means to be a professional: ethics, reliability and responsibility in the shop.",
+          "learning_objectives": [
+            "Identify the four major arc welding processes (SMAW, GMAW, GTAW, FCAW) and a typical use for each.",
+            "Describe the basic parts of a welding circuit and common welding equipment.",
+            "Explain the difference between a consumable and non-consumable electrode.",
+            "Identify common welding tools and their functions.",
+            "Describe professional ethics and responsible conduct in a welding shop."
+          ],
+          "lesson_content": {
+            "topics": [
+              "SMAW",
+              "GMAW/MIG",
+              "GTAW/TIG",
+              "FCAW",
+              "Welding circuit",
+              "Power source",
+              "Electrode",
+              "Consumable vs non-consumable",
+              "Shielding",
+              "Welding tools",
+              "Professional ethics",
+              "Reliability"
+            ],
+            "lessons": [
+              "##The welding circuit",
+              "Every arc welding process uses the same basic idea: a power source pushes electric current through a circuit, creating an arc between an electrode and the workpiece. The heat of the arc (thousands of degrees) melts the metal so it fuses. The circuit runs from the power source, through the electrode lead to the electrode, across the arc to the work, and back through the work (ground) lead. A clean, tight work-lead connection is essential for a stable arc.",
+              "##The four major arc processes",
+              "SMAW (Shielded Metal Arc Welding), or 'stick,' uses a flux-coated consumable electrode. The flux burns to create a shielding gas and leaves slag on top. It is portable, cheap, and works outdoors and on dirty or rusty metal — ideal for construction, repair and field work.",
+              "GMAW (Gas Metal Arc Welding), or 'MIG,' feeds a continuous solid wire and uses a bottled shielding gas. It is fast, clean and easy to learn, which makes it the most common process in manufacturing.",
+              "GTAW (Gas Tungsten Arc Welding), or 'TIG,' uses a non-consumable tungsten electrode and a separate filler rod, with shielding gas. It is the most precise process and excels on thin metal, aluminum and stainless steel.",
+              "FCAW (Flux-Cored Arc Welding) uses a tubular wire filled with flux. It deposits metal quickly and performs well on thick material and in the field, including self-shielded versions that work in wind.",
+              "##Equipment and tools",
+              "Common equipment includes the power source (which controls current), electrode holder or wire-feed gun, work clamp, cables, and gas supply where used. Hand tools every welder carries include a chipping hammer and wire brush (to remove slag), locking pliers, a soapstone or marker, a wire brush, grinders, clamps and a steel square. The machine's duty cycle tells you how long it can run at a set amperage before it must cool.",
+              "##Professional ethics",
+              "A welder's work is often hidden inside a structure, where no one can see a shortcut — but lives can depend on it. Professional ethics means welding to the specified procedure even when no one is watching, reporting defects honestly, following safety rules, respecting equipment and coworkers, and never claiming a certification or qualification you do not hold. Reliability, honesty and craftsmanship are what make a welder trusted and employable."
+            ]
+          },
+          "vocabulary": [
+            {
+              "term": "SMAW",
+              "definition": "Shielded Metal Arc Welding ('stick') — uses a flux-coated consumable electrode; versatile and portable."
+            },
+            {
+              "term": "GMAW / MIG",
+              "definition": "Gas Metal Arc Welding — feeds a solid wire electrode and uses shielding gas; fast and easy to learn."
+            },
+            {
+              "term": "GTAW / TIG",
+              "definition": "Gas Tungsten Arc Welding — uses a non-consumable tungsten electrode and shielding gas; very precise."
+            },
+            {
+              "term": "FCAW",
+              "definition": "Flux-Cored Arc Welding — uses a tubular wire filled with flux; high deposition, good for thick and field work."
+            },
+            {
+              "term": "Consumable electrode",
+              "definition": "An electrode that melts and becomes part of the weld (used in SMAW, GMAW, FCAW)."
+            },
+            {
+              "term": "Non-consumable electrode",
+              "definition": "An electrode that does not melt into the weld, such as the tungsten used in GTAW."
+            },
+            {
+              "term": "Shielding gas",
+              "definition": "A gas (e.g., argon, CO₂) that protects the molten weld pool from the atmosphere."
+            },
+            {
+              "term": "Flux",
+              "definition": "A coating or core material that shields the weld and forms slag, protecting it from oxidation."
+            },
+            {
+              "term": "Welding circuit",
+              "definition": "The complete electrical path: power source, electrode lead, arc, workpiece and work (ground) lead."
+            },
+            {
+              "term": "Duty cycle",
+              "definition": "The percentage of a 10-minute period a welding machine can run at a given amperage without overheating."
+            }
+          ],
+          "practice": [
+            {
+              "q": "A job requires welding rusty steel outdoors in windy conditions. Which processes are best suited and why?",
+              "a": "SMAW and self-shielded FCAW — both tolerate dirty/rusty metal and wind because their flux provides shielding; MIG/TIG shielding gas blows away in wind."
+            },
+            {
+              "q": "Trace the path of current through a basic SMAW welding circuit.",
+              "a": "Power source → electrode lead → electrode → arc → workpiece → work (ground) lead → back to power source."
+            },
+            {
+              "q": "Why is TIG preferred for thin stainless tubing?",
+              "a": "TIG gives precise heat control and a clean, high-quality weld with no slag, ideal for thin, corrosion-resistant metal."
+            },
+            {
+              "q": "A welder is asked to skip a required pass to save time on a hidden joint. What is the ethical response?",
+              "a": "Refuse and weld to the specified procedure; the joint's strength may be critical and hidden work must still meet the code."
+            },
+            {
+              "q": "Explain why MIG is the most common process in production manufacturing.",
+              "a": "It is fast, clean, easy to learn, and uses continuous wire feed, giving high productivity and consistent welds."
+            }
+          ],
+          "assignment": "Create a one-page comparison chart of the four major arc welding processes (SMAW, GMAW, GTAW, FCAW). For each, list the electrode type, how it is shielded, two advantages, and one typical application. Then write a short paragraph describing a welding situation you have seen or can imagine, and state which process you would choose and why.",
+          "components": [
+            "warm_up",
+            "instructor_overview",
+            "learning_objectives",
+            "lesson_content",
+            "vocabulary",
+            "practice",
+            "assignment",
+            "weekly_quiz"
+          ]
+        }
+      ],
+      "module_test": {
+        "title": "Module 1 Test — Introduction to Welding Technology (25 questions)",
+        "question_count": 25,
+        "answer_explanations": true,
+        "practical_component": true,
+        "questions": [
+          {
+            "q": "OSHA is responsible for:",
+            "options": [
+              "Publishing welding codes",
+              "Enforcing workplace safety standards",
+              "Selling welding gas",
+              "Certifying welders"
+            ],
+            "answer": "B",
+            "explanation": "OSHA enforces workplace safety and health standards; AWS publishes welding codes and certifies welders."
+          },
+          {
+            "q": "The painful eye condition from arc UV exposure is called:",
+            "options": [
+              "Cataract",
+              "Arc eye / flash burn",
+              "Astigmatism",
+              "Glaucoma"
+            ],
+            "answer": "B",
+            "explanation": "Arc eye (flash burn) is caused by ultraviolet radiation from the arc."
+          },
+          {
+            "q": "Correct lens shade range for most arc welding is about:",
+            "options": [
+              "1–3",
+              "4–6",
+              "10–13",
+              "0 (clear)"
+            ],
+            "answer": "C",
+            "explanation": "Arc welding typically requires roughly shade 10–13."
+          },
+          {
+            "q": "Which is NOT acceptable welding clothing?",
+            "options": [
+              "FR cotton",
+              "Leather",
+              "Polyester",
+              "Welding leathers"
+            ],
+            "answer": "C",
+            "explanation": "Polyester and other synthetics can melt to the skin."
+          },
+          {
+            "q": "Compressed-gas cylinders must be:",
+            "options": [
+              "Laid flat",
+              "Stored upright and secured",
+              "Kept near oil",
+              "Left uncapped"
+            ],
+            "answer": "B",
+            "explanation": "Cylinders are stored upright, secured, with caps on."
+          },
+          {
+            "q": "Oxygen is dangerous around oil/grease because it:",
+            "options": [
+              "Is flammable",
+              "Accelerates combustion",
+              "Is toxic",
+              "Is heavy"
+            ],
+            "answer": "B",
+            "explanation": "Oxygen is an oxidizer that can cause violent ignition with oil/grease."
+          },
+          {
+            "q": "The smoke rising from a weld is the:",
+            "options": [
+              "Slag",
+              "Fume plume",
+              "Arc flash",
+              "Spatter"
+            ],
+            "answer": "B",
+            "explanation": "The fume plume contains metal oxides and gases to avoid breathing."
+          },
+          {
+            "q": "Which organization certifies welders and publishes welding codes?",
+            "options": [
+              "OSHA",
+              "AWS",
+              "EPA",
+              "DOT"
+            ],
+            "answer": "B",
+            "explanation": "The American Welding Society (AWS) publishes codes and certifies welders."
+          },
+          {
+            "q": "SMAW is also called:",
+            "options": [
+              "MIG",
+              "TIG",
+              "Stick",
+              "Flux-core"
+            ],
+            "answer": "C",
+            "explanation": "SMAW is 'stick' welding."
+          },
+          {
+            "q": "GMAW is also called:",
+            "options": [
+              "Stick",
+              "MIG",
+              "TIG",
+              "Oxy-fuel"
+            ],
+            "answer": "B",
+            "explanation": "GMAW is MIG welding."
+          },
+          {
+            "q": "Which process uses a tungsten electrode?",
+            "options": [
+              "SMAW",
+              "GMAW",
+              "GTAW",
+              "FCAW"
+            ],
+            "answer": "C",
+            "explanation": "GTAW/TIG uses a non-consumable tungsten electrode."
+          },
+          {
+            "q": "A consumable electrode is one that:",
+            "options": [
+              "Never melts",
+              "Melts into the weld",
+              "Is made of tungsten",
+              "Carries only gas"
+            ],
+            "answer": "B",
+            "explanation": "Consumable electrodes melt and become part of the weld."
+          },
+          {
+            "q": "Which process best tolerates wind and dirty metal?",
+            "options": [
+              "MIG",
+              "TIG",
+              "SMAW / self-shielded FCAW",
+              "None"
+            ],
+            "answer": "C",
+            "explanation": "Flux-based processes (SMAW, self-shielded FCAW) resist wind and surface contamination."
+          },
+          {
+            "q": "Shielding gas is used to:",
+            "options": [
+              "Cool the cable",
+              "Protect the weld pool from the air",
+              "Darken the lens",
+              "Add color"
+            ],
+            "answer": "B",
+            "explanation": "Shielding gas protects the molten pool from atmospheric contamination."
+          },
+          {
+            "q": "Duty cycle is a measure of:",
+            "options": [
+              "Weld strength",
+              "Machine run time at an amperage in 10 minutes",
+              "Electrode length",
+              "Gas flow"
+            ],
+            "answer": "B",
+            "explanation": "Duty cycle is the percent of a 10-minute span a machine can weld at a given amperage."
+          },
+          {
+            "q": "Slag is removed with a:",
+            "options": [
+              "Torch",
+              "Chipping hammer and wire brush",
+              "Paintbrush",
+              "Micrometer"
+            ],
+            "answer": "B",
+            "explanation": "A chipping hammer and wire brush remove slag after SMAW/FCAW."
+          },
+          {
+            "q": "Which is a core PPE item for arc welding?",
+            "options": [
+              "Sandals",
+              "Welding helmet with correct shade",
+              "Short sleeves",
+              "Polyester gloves"
+            ],
+            "answer": "B",
+            "explanation": "A helmet with the correct shade lens is essential arc-welding PPE."
+          },
+          {
+            "q": "Good housekeeping in a welding shop helps mainly to:",
+            "options": [
+              "Speed welding",
+              "Prevent fire and trip hazards",
+              "Darken the arc",
+              "Increase amperage"
+            ],
+            "answer": "B",
+            "explanation": "Clean, clutter-free areas reduce fire and fall hazards."
+          },
+          {
+            "q": "The four major arc welding processes are:",
+            "options": [
+              "SMAW, GMAW, GTAW, FCAW",
+              "MIG, TIG, braze, solder",
+              "Oxy, plasma, laser, stick",
+              "SMAW, braze, solder, TIG"
+            ],
+            "answer": "A",
+            "explanation": "The four major arc processes are SMAW, GMAW, GTAW and FCAW."
+          },
+          {
+            "q": "Which process is the most common in production manufacturing?",
+            "options": [
+              "SMAW",
+              "GMAW/MIG",
+              "GTAW/TIG",
+              "Oxy-fuel"
+            ],
+            "answer": "B",
+            "explanation": "MIG is fast, clean and easy to learn, making it common in manufacturing."
+          },
+          {
+            "q": "A welder asked to skip a required weld pass on a hidden joint should:",
+            "options": [
+              "Skip it to save time",
+              "Weld to the specified procedure",
+              "Hide the joint",
+              "Ask a coworker to do it"
+            ],
+            "answer": "B",
+            "explanation": "Ethics and code require welding to procedure even on hidden work."
+          },
+          {
+            "q": "The welding arc produces temperatures in the range of:",
+            "options": [
+              "Under 100°F",
+              "A few hundred degrees",
+              "Thousands of degrees",
+              "Exactly 212°F"
+            ],
+            "answer": "C",
+            "explanation": "Arc temperatures reach thousands of degrees, melting metal."
+          },
+          {
+            "q": "A frayed welding cable should be:",
+            "options": [
+              "Taped and ignored",
+              "Inspected and repaired/replaced before use",
+              "Used until it fails",
+              "Painted"
+            ],
+            "answer": "B",
+            "explanation": "Damaged cables cause shock/arcing and must be repaired or replaced before use."
+          },
+          {
+            "q": "TIG welding is especially suited to:",
+            "options": [
+              "Thick rusty plate",
+              "Thin aluminum and stainless steel",
+              "Dirty field repair",
+              "Fastest production"
+            ],
+            "answer": "B",
+            "explanation": "TIG's precise control suits thin aluminum and stainless steel."
+          },
+          {
+            "q": "The best first step before using any welding equipment is to:",
+            "options": [
+              "Turn amperage to maximum",
+              "Perform a quick safety and equipment inspection",
+              "Remove your gloves",
+              "Skip the helmet"
+            ],
+            "answer": "B",
+            "explanation": "A pre-use safety/equipment inspection prevents most accidents."
+          }
+        ]
+      },
+      "assessment_details": [
+        {
+          "type": "quiz",
+          "question_count": 10
+        },
+        {
+          "type": "module_test",
+          "question_count": 25
+        }
+      ],
+      "learning_objectives_module": [
+        "Describe the welding industry, its sectors, and career pathways for welders.",
+        "Apply OSHA-based safety practices and select correct personal protective equipment (PPE).",
+        "Identify common welding and cutting hazards and the controls that reduce them.",
+        "Recognize the four major arc welding processes and basic welding equipment.",
+        "Demonstrate professional ethics and responsibility in the welding shop."
+      ]
+    },
+    {
+      "module_number": 2,
+      "title": "Welding Mathematics and Blueprint Reading",
+      "week_start": 3,
+      "week_end": 4,
+      "description": "Students build the practical math welders use every day — fractions, decimals, geometry and welding calculations — and learn to read blueprints, interpret welding symbols, and work from fabrication drawings.",
+      "topics": [
+        "Welding Mathematics and Blueprint Reading",
+        "Fractions and Decimals",
+        "Geometry",
+        "Welding Calculations",
+        "Blueprint Reading",
+        "Welding Symbols",
+        "Fabrication Drawings",
+        "Layout Procedures",
+        "Blueprint Interpretation Exercise",
+        "15 Questions",
+        "30 Questions"
+      ],
+      "labs_and_practical_activities": [
+        "Virtual Lab"
+      ],
+      "assessments": [
+        "Quiz",
+        "Module Test"
+      ],
+      "source_content": [
+        "Module 2 (Weeks 3–4)",
+        "Welding Mathematics and Blueprint Reading",
+        "Topics",
+        "Fractions and Decimals",
+        "Measurement Systems",
+        "Geometry",
+        "Welding Calculations",
+        "Blueprint Reading",
+        "Welding Symbols",
+        "Fabrication Drawings",
+        "Layout Procedures",
+        "Virtual Lab",
+        "Blueprint Interpretation Exercise",
+        "Quiz",
+        "15 Questions",
+        "Module Test",
+        "30 Questions"
+      ],
+      "weeks": [
+        {
+          "week_number": 3,
+          "title": "Welding Mathematics",
+          "module_number": 2,
+          "weekly_focus_explicit": true,
+          "quiz_title": null,
+          "weekly_quiz": {
+            "title": "Welding Mathematics",
+            "question_count": 10,
+            "questions": [
+              {
+                "q": "3/8 + 1/4 equals:",
+                "options": [
+                  "4/12",
+                  "5/8",
+                  "1/2",
+                  "5/16"
+                ],
+                "answer": "B",
+                "explanation": "Common denominator 8: 3/8 + 2/8 = 5/8."
+              },
+              {
+                "q": "5/8 inch as a decimal is:",
+                "options": [
+                  "0.58",
+                  "0.625",
+                  "0.8",
+                  "0.375"
+                ],
+                "answer": "B",
+                "explanation": "5 ÷ 8 = 0.625."
+              },
+              {
+                "q": "1 inch equals how many millimeters?",
+                "options": [
+                  "10",
+                  "2.54",
+                  "25.4",
+                  "100"
+                ],
+                "answer": "C",
+                "explanation": "1 inch = 25.4 mm."
+              },
+              {
+                "q": "The hypotenuse of a right triangle with legs 6 and 8 is:",
+                "options": [
+                  "10",
+                  "12",
+                  "14",
+                  "48"
+                ],
+                "answer": "A",
+                "explanation": "6²+8² = 36+64 = 100; √100 = 10."
+              },
+              {
+                "q": "Perimeter of a 10 in × 5 in rectangle:",
+                "options": [
+                  "15 in",
+                  "30 in",
+                  "50 in",
+                  "25 in"
+                ],
+                "answer": "B",
+                "explanation": "10+5+10+5 = 30 in."
+              },
+              {
+                "q": "Area of a 10 in × 5 in rectangle:",
+                "options": [
+                  "15 in²",
+                  "30 in²",
+                  "50 in²",
+                  "25 in²"
+                ],
+                "answer": "C",
+                "explanation": "Area = length × width = 10 × 5 = 50 in²."
+              },
+              {
+                "q": "The '3-4-5 rule' is used to:",
+                "options": [
+                  "Set amperage",
+                  "Make a true right angle",
+                  "Pick an electrode",
+                  "Mix gas"
+                ],
+                "answer": "B",
+                "explanation": "A 3-4-5 triangle produces a true 90° corner."
+              },
+              {
+                "q": "Tolerance means:",
+                "options": [
+                  "The weld's color",
+                  "Allowable variation from a dimension",
+                  "The lens shade",
+                  "Gas pressure"
+                ],
+                "answer": "B",
+                "explanation": "Tolerance is how much a dimension may vary and still pass."
+              },
+              {
+                "q": "3/4 inch in decimal is:",
+                "options": [
+                  "0.75",
+                  "0.34",
+                  "0.43",
+                  "0.075"
+                ],
+                "answer": "A",
+                "explanation": "3 ÷ 4 = 0.75."
+              },
+              {
+                "q": "Cutting five 7-in pieces needs stock of at least (ignore kerf):",
+                "options": [
+                  "12 in",
+                  "35 in",
+                  "57 in",
+                  "25 in"
+                ],
+                "answer": "B",
+                "explanation": "5 × 7 = 35 inches."
+              }
+            ]
+          },
+          "content_source": "authored_full",
+          "warm_up": [
+            {
+              "q": "Add 3/8 + 1/4 (as a fraction).",
+              "a": "5/8 (3/8 + 2/8)."
+            },
+            {
+              "q": "Convert 5/8 inch to a decimal.",
+              "a": "0.625 inch."
+            },
+            {
+              "q": "Convert 0.625 inch to millimeters (1 in = 25.4 mm).",
+              "a": "≈ 15.9 mm."
+            },
+            {
+              "q": "On a right triangle with legs 3 and 4, what is the hypotenuse?",
+              "a": "5 (3²+4² = 9+16 = 25; √25 = 5)."
+            },
+            {
+              "q": "What is the perimeter of a 6 in × 4 in rectangle?",
+              "a": "20 inches (6+4+6+4)."
+            }
+          ],
+          "instructor_overview": "Welders do math constantly — measuring material, cutting to length, figuring angles, and estimating gas and filler. This week sharpens the fraction, decimal and geometry skills you need so you never have to guess at the bench.",
+          "learning_objectives": [
+            "Add, subtract, multiply and divide fractions and decimals used in measurement.",
+            "Convert between fractions, decimals and inches/millimeters.",
+            "Read a tape measure to 1/16 inch and a metric rule to the millimeter.",
+            "Use geometry to find perimeter, area, and the length of an angled cut.",
+            "Apply the Pythagorean theorem to lay out a right-angle (3-4-5) corner."
+          ],
+          "lesson_content": {
+            "topics": [
+              "Fractions",
+              "Decimals",
+              "Percentages",
+              "Unit conversion",
+              "Tape measure reading",
+              "Perimeter",
+              "Area",
+              "Angles",
+              "Pythagorean theorem",
+              "Material calculations",
+              "Weld length"
+            ],
+            "lessons": [
+              "##Fractions and decimals",
+              "Welders measure in fractions of an inch (down to 1/16 or 1/32) and in millimeters. To add fractions, find a common denominator: 3/8 + 1/4 = 3/8 + 2/8 = 5/8. To convert a fraction to a decimal, divide the top by the bottom: 5/8 = 0.625 inch. To convert inches to millimeters, multiply by 25.4: 0.625 × 25.4 ≈ 15.9 mm.",
+              "##Reading a tape measure",
+              "A standard inch is divided into halves, quarters, eighths and sixteenths. The longest marks are inches, the next are 1/2, then 1/4, 1/8 and the shortest are 1/16. Reading accurately to 1/16 inch is a core welding skill — a layout error here becomes a cutting error.",
+              "##Geometry for welders",
+              "Perimeter is the distance around a shape — useful for figuring how much weld or edge preparation a part needs. Area (length × width for a rectangle) helps estimate paint, plate weight, or coverage. Angles matter for miter cuts and fit-up.",
+              "##The Pythagorean theorem and squaring",
+              "For any right triangle, a² + b² = c². Welders use this to find diagonal lengths and to check that a frame is square. The '3-4-5 rule' is a shortcut: if one side measures 3 units, the adjacent side 4 units, and the diagonal is exactly 5 units, the corner is a true 90°. Scaling it up (6-8-10, 9-12-15) works for larger layouts.",
+              "##Material and weld calculations",
+              "Welders estimate the length of weld needed, the number of pieces that can be cut from stock (accounting for saw kerf), and filler/gas use. For example, from a 20-ft bar you can cut four 4-ft pieces (16 ft) and have 4 ft left — before kerf. Always allow for the width of each cut."
+            ]
+          },
+          "vocabulary": [
+            {
+              "term": "Fraction",
+              "definition": "A number showing parts of a whole, e.g., 3/4 inch; welders commonly work to 1/16."
+            },
+            {
+              "term": "Decimal",
+              "definition": "A number written with a decimal point, e.g., 0.75 inch; many drawings and calipers use decimals."
+            },
+            {
+              "term": "Tolerance",
+              "definition": "The allowable amount a dimension may vary from the stated size, e.g., ±1/16 inch."
+            },
+            {
+              "term": "Perimeter",
+              "definition": "The total distance around the outside of a shape."
+            },
+            {
+              "term": "Area",
+              "definition": "The amount of surface a shape covers, measured in square units (e.g., in²)."
+            },
+            {
+              "term": "Right angle",
+              "definition": "A 90-degree angle, often checked with the 3-4-5 method."
+            },
+            {
+              "term": "Pythagorean theorem",
+              "definition": "For a right triangle, a² + b² = c²; used to find diagonals and square corners."
+            },
+            {
+              "term": "Hypotenuse",
+              "definition": "The longest side of a right triangle, opposite the right angle."
+            },
+            {
+              "term": "Conversion factor",
+              "definition": "A number used to change units, e.g., 1 inch = 25.4 mm."
+            },
+            {
+              "term": "Scale",
+              "definition": "The ratio between the drawing size and the real part size, e.g., 1:2."
+            }
+          ],
+          "practice": [
+            {
+              "q": "A plate is 12 in × 8 in. Find its area and perimeter.",
+              "a": "Area = 96 in² (12×8); perimeter = 40 in (12+8+12+8)."
+            },
+            {
+              "q": "You need five pieces each 7 in long. How long must the stock be, ignoring kerf?",
+              "a": "35 inches (5 × 7)."
+            },
+            {
+              "q": "A frame's sides measure 3 ft and 4 ft. What diagonal confirms it is square?",
+              "a": "5 ft (3-4-5 rule)."
+            },
+            {
+              "q": "Convert 3/4 inch to millimeters.",
+              "a": "19.05 mm (0.75 × 25.4)."
+            },
+            {
+              "q": "A bar is 20 ft. How many 6-ft pieces can you cut, and how much is left (ignore kerf)?",
+              "a": "Three 6-ft pieces (18 ft), 2 ft left over."
+            }
+          ],
+          "assignment": "Complete a 15-problem welder's math worksheet covering fraction addition, fraction-to-decimal conversion, inch-to-millimeter conversion, perimeter and area, and two 3-4-5 squaring problems. Then measure five objects in your environment to the nearest 1/16 inch and record both the fraction and decimal value.",
+          "components": [
+            "warm_up",
+            "instructor_overview",
+            "learning_objectives",
+            "lesson_content",
+            "vocabulary",
+            "practice",
+            "assignment",
+            "weekly_quiz"
+          ]
+        },
+        {
+          "week_number": 4,
+          "title": "Blueprint Reading & Welding Symbols",
+          "module_number": 2,
+          "weekly_focus_explicit": true,
+          "quiz_title": null,
+          "weekly_quiz": {
+            "title": "Blueprint Reading & Welding Symbols",
+            "question_count": 10,
+            "questions": [
+              {
+                "q": "An orthographic drawing shows the part as:",
+                "options": [
+                  "One 3-D picture",
+                  "Separate top, front and side views",
+                  "Only a title block",
+                  "A photograph"
+                ],
+                "answer": "B",
+                "explanation": "Orthographic projection uses separate top, front and side views."
+              },
+              {
+                "q": "The title block usually lists all EXCEPT:",
+                "options": [
+                  "Part name",
+                  "Scale",
+                  "Material",
+                  "The welder's lunch break"
+                ],
+                "answer": "D",
+                "explanation": "The title block lists part name, scale, material and drawing number."
+              },
+              {
+                "q": "A weld symbol BELOW the reference line means weld the:",
+                "options": [
+                  "Other side",
+                  "Arrow side",
+                  "Top only",
+                  "Both sides"
+                ],
+                "answer": "B",
+                "explanation": "Below the line = arrow side; above the line = other side."
+              },
+              {
+                "q": "A small triangle on the reference line indicates a:",
+                "options": [
+                  "Groove weld",
+                  "Fillet weld",
+                  "Plug weld",
+                  "Spot weld"
+                ],
+                "answer": "B",
+                "explanation": "The triangle is the fillet-weld symbol."
+              },
+              {
+                "q": "The number to the left of a fillet symbol gives the:",
+                "options": [
+                  "Length only",
+                  "Weld size (leg)",
+                  "Amperage",
+                  "Gas flow"
+                ],
+                "answer": "B",
+                "explanation": "The size (leg dimension) is placed to the left of the fillet triangle."
+              },
+              {
+                "q": "'Weld all around' is shown by a:",
+                "options": [
+                  "Filled flag",
+                  "Filled circle at the arrow bend",
+                  "Tail note",
+                  "Dashed line"
+                ],
+                "answer": "B",
+                "explanation": "A filled circle at the bend of the arrow means weld all around."
+              },
+              {
+                "q": "A filled flag on the symbol indicates a:",
+                "options": [
+                  "Shop weld",
+                  "Field weld",
+                  "Tack weld",
+                  "Ground weld"
+                ],
+                "answer": "B",
+                "explanation": "The flag denotes a field (on-site) weld."
+              },
+              {
+                "q": "The tail of a welding symbol may contain the:",
+                "options": [
+                  "Welder's name",
+                  "Process or specification",
+                  "Lens shade",
+                  "Gas color"
+                ],
+                "answer": "B",
+                "explanation": "The tail carries notes such as the welding process or specification."
+              },
+              {
+                "q": "At scale 1:2, a 4-inch drawing line represents a real length of:",
+                "options": [
+                  "2 in",
+                  "4 in",
+                  "8 in",
+                  "1 in"
+                ],
+                "answer": "C",
+                "explanation": "Real = drawing × 2 = 8 inches."
+              },
+              {
+                "q": "Groove-weld symbols are shaped to match the:",
+                "options": [
+                  "Welder's initials",
+                  "Joint preparation (V, bevel, U, J)",
+                  "Gas type",
+                  "Lens shade"
+                ],
+                "answer": "B",
+                "explanation": "Groove symbols mirror the prepared joint geometry."
+              }
+            ]
+          },
+          "content_source": "authored_full",
+          "warm_up": [
+            {
+              "q": "What three views are typical on an orthographic drawing?",
+              "a": "Top, front and side views."
+            },
+            {
+              "q": "Where is the title block usually found and what does it contain?",
+              "a": "Lower-right corner; part name, material, scale and drawing number."
+            },
+            {
+              "q": "On a welding symbol, what does a symbol placed BELOW the reference line mean?",
+              "a": "Weld the arrow side of the joint."
+            },
+            {
+              "q": "What weld type does a small triangle represent?",
+              "a": "A fillet weld."
+            },
+            {
+              "q": "What does a filled circle at the arrow's bend indicate?",
+              "a": "Weld all around."
+            }
+          ],
+          "instructor_overview": "A blueprint tells a welder exactly what to build, how big, and where to weld — without a word of conversation. This week you learn to read fabrication drawings and decode the AWS welding symbol, the welder's universal language.",
+          "learning_objectives": [
+            "Identify the main views on an orthographic drawing (top, front, side) and read an isometric view.",
+            "Interpret lines, dimensions, scale and the title block on a blueprint.",
+            "Identify the parts of the AWS welding symbol: reference line, arrow, and weld symbol.",
+            "Interpret fillet- and groove-weld symbols, including size and side (arrow vs other).",
+            "Read a simple fabrication drawing and describe what to build and weld."
+          ],
+          "lesson_content": {
+            "topics": [
+              "Orthographic views",
+              "Isometric views",
+              "Lines and dimensions",
+              "Scale",
+              "Title block",
+              "Welding symbol",
+              "Reference line",
+              "Arrow side",
+              "Other side",
+              "Fillet weld symbol",
+              "Groove weld symbol",
+              "Bill of materials"
+            ],
+            "lessons": [
+              "##Reading the drawing",
+              "Most fabrication drawings use orthographic projection: separate top, front and side views that together describe a 3-D part. An isometric view shows the part in a single pictorial drawing. Dimension lines give sizes; the scale (e.g., 1:2) states the ratio of drawing size to real size; and the title block — usually lower right — lists the part name, material, scale and drawing number. A bill of materials lists every piece needed.",
+              "##The AWS welding symbol",
+              "The welding symbol is the welder's instruction. Its backbone is a horizontal reference line with an arrow at one end pointing to the joint. Weld information is placed on the reference line. A key rule: a weld symbol placed BELOW the reference line means weld the ARROW side of the joint; a symbol placed ABOVE the line means weld the OTHER side. Symbols on both sides mean weld both sides.",
+              "##Weld-type symbols",
+              "A small triangle on the reference line means a fillet weld (used on lap and T-joints). The size is written to the left of the triangle (e.g., 1/4 means a 1/4-inch fillet). Groove welds use shapes matching the joint preparation (square, V, bevel, U, J). A tail at the end of the reference line can carry extra notes such as the process (e.g., GMAW) or a specification.",
+              "##Supplementary symbols",
+              "A filled circle at the bend of the arrow means 'weld all around.' A filled flag means a field weld (made on site, not in the shop). A contour symbol can call for the weld face to be flat, convex or ground. Reading these correctly ensures the finished part matches the engineer's intent.",
+              "##Putting it together",
+              "Given a drawing of a bracket welded to a plate, a welder reads: the views to see the shape and size, the dimensions to lay it out, and the welding symbol to know the weld type (say, a 1/4-inch fillet), the side, and whether it goes all around. Only then do they cut, fit and weld."
+            ]
+          },
+          "vocabulary": [
+            {
+              "term": "Blueprint",
+              "definition": "A technical drawing that shows how a part or structure is to be built."
+            },
+            {
+              "term": "Orthographic view",
+              "definition": "A flat drawing showing separate top, front and side views of a part."
+            },
+            {
+              "term": "Isometric view",
+              "definition": "A single 3-D-style drawing that shows three faces of a part at once."
+            },
+            {
+              "term": "Title block",
+              "definition": "The boxed area (usually lower right) listing part name, scale, material and drawing number."
+            },
+            {
+              "term": "Welding symbol",
+              "definition": "A standardized AWS notation on a drawing that tells the welder the weld type, size, and location."
+            },
+            {
+              "term": "Reference line",
+              "definition": "The horizontal line of a welding symbol that carries the weld information."
+            },
+            {
+              "term": "Arrow side",
+              "definition": "The side of the joint the arrow points to; a symbol below the reference line applies here."
+            },
+            {
+              "term": "Other side",
+              "definition": "The side of the joint away from the arrow; a symbol above the reference line applies here."
+            },
+            {
+              "term": "Fillet weld",
+              "definition": "A triangular weld joining two surfaces at roughly a right angle (e.g., a T-joint)."
+            },
+            {
+              "term": "Groove weld",
+              "definition": "A weld made in a groove between parts, often prepared with a bevel for full penetration."
+            }
+          ],
+          "practice": [
+            {
+              "q": "A welding symbol shows a triangle below the reference line with '5/16' to its left. Describe the weld.",
+              "a": "A 5/16-inch fillet weld on the arrow side of the joint."
+            },
+            {
+              "q": "A symbol has triangles both above and below the line. What does it call for?",
+              "a": "Fillet welds on both sides of the joint."
+            },
+            {
+              "q": "The tail of a welding symbol reads 'GMAW.' What does that tell the welder?",
+              "a": "The weld is to be made with the GMAW (MIG) process."
+            },
+            {
+              "q": "A drawing is labeled scale 1:2. A line measures 3 inches on paper. How long is the real part?",
+              "a": "6 inches (real = drawing × 2)."
+            },
+            {
+              "q": "A symbol includes a filled flag at the junction of arrow and reference line. What does it mean?",
+              "a": "It is a field weld, made on site rather than in the shop."
+            }
+          ],
+          "assignment": "From a provided one-page fabrication drawing of a welded bracket, write a short 'build sheet': list each piece from the bill of materials with its size, state the weld type/size and side from each welding symbol, name any 'weld all around' or field-weld calls, and describe the order in which you would cut, fit and weld the part.",
+          "components": [
+            "warm_up",
+            "instructor_overview",
+            "learning_objectives",
+            "lesson_content",
+            "vocabulary",
+            "practice",
+            "assignment",
+            "weekly_quiz"
+          ]
+        }
+      ],
+      "module_test": {
+        "title": "Module 2 Test — Welding Mathematics and Blueprint Reading (30 questions)",
+        "question_count": 30,
+        "answer_explanations": true,
+        "practical_component": true,
+        "questions": [
+          {
+            "q": "1/2 + 1/4 equals:",
+            "options": [
+              "2/6",
+              "3/4",
+              "1/8",
+              "2/4"
+            ],
+            "answer": "B",
+            "explanation": "2/4 + 1/4 = 3/4."
+          },
+          {
+            "q": "7/8 inch as a decimal is:",
+            "options": [
+              "0.78",
+              "0.875",
+              "0.87",
+              "0.75"
+            ],
+            "answer": "B",
+            "explanation": "7 ÷ 8 = 0.875."
+          },
+          {
+            "q": "Convert 1 inch to mm:",
+            "options": [
+              "12.7",
+              "25.4",
+              "2.54",
+              "100"
+            ],
+            "answer": "B",
+            "explanation": "1 in = 25.4 mm."
+          },
+          {
+            "q": "Convert 50 mm to inches (approx):",
+            "options": [
+              "0.5 in",
+              "1.97 in",
+              "5 in",
+              "25 in"
+            ],
+            "answer": "B",
+            "explanation": "50 ÷ 25.4 ≈ 1.97 in."
+          },
+          {
+            "q": "Legs 9 and 12: hypotenuse =",
+            "options": [
+              "13",
+              "15",
+              "21",
+              "108"
+            ],
+            "answer": "B",
+            "explanation": "9²+12² = 81+144 = 225; √225 = 15."
+          },
+          {
+            "q": "Perimeter of a 12×8 in rectangle:",
+            "options": [
+              "20",
+              "40",
+              "96",
+              "32"
+            ],
+            "answer": "B",
+            "explanation": "12+8+12+8 = 40 in."
+          },
+          {
+            "q": "Area of a 12×8 in rectangle:",
+            "options": [
+              "20 in²",
+              "40 in²",
+              "96 in²",
+              "48 in²"
+            ],
+            "answer": "C",
+            "explanation": "12 × 8 = 96 in²."
+          },
+          {
+            "q": "The 3-4-5 rule checks a:",
+            "options": [
+              "Weld size",
+              "Right angle",
+              "Gas mix",
+              "Lens shade"
+            ],
+            "answer": "B",
+            "explanation": "It confirms a true 90° corner."
+          },
+          {
+            "q": "Tolerance ±1/16 means a 2-inch dimension is acceptable from:",
+            "options": [
+              "1 to 3 in",
+              "1-15/16 to 2-1/16 in",
+              "Exactly 2 in only",
+              "0 to 2 in"
+            ],
+            "answer": "B",
+            "explanation": "±1/16 around 2 in gives 1-15/16 to 2-1/16."
+          },
+          {
+            "q": "Saw kerf is the:",
+            "options": [
+              "Weld bead",
+              "Width of material removed by the cut",
+              "Drawing scale",
+              "Bevel angle"
+            ],
+            "answer": "B",
+            "explanation": "Kerf is the material width removed by the cutting tool, which must be allowed for."
+          },
+          {
+            "q": "5/16 as a decimal:",
+            "options": [
+              "0.3125",
+              "0.5",
+              "0.16",
+              "0.31"
+            ],
+            "answer": "A",
+            "explanation": "5 ÷ 16 = 0.3125."
+          },
+          {
+            "q": "Orthographic projection shows:",
+            "options": [
+              "One 3-D picture",
+              "Top, front, side views",
+              "A photo",
+              "Only dimensions"
+            ],
+            "answer": "B",
+            "explanation": "Separate top, front and side views."
+          },
+          {
+            "q": "An isometric drawing shows:",
+            "options": [
+              "Three flat views",
+              "A single pictorial 3-D view",
+              "Only the title block",
+              "A bill of materials"
+            ],
+            "answer": "B",
+            "explanation": "Isometric gives one 3-D-style view."
+          },
+          {
+            "q": "The title block is usually in the:",
+            "options": [
+              "Upper left",
+              "Center",
+              "Lower right",
+              "Margin top"
+            ],
+            "answer": "C",
+            "explanation": "Conventionally the lower-right corner."
+          },
+          {
+            "q": "A weld symbol below the reference line = weld:",
+            "options": [
+              "Other side",
+              "Arrow side",
+              "Both sides",
+              "All around"
+            ],
+            "answer": "B",
+            "explanation": "Below line = arrow side."
+          },
+          {
+            "q": "A weld symbol above the reference line = weld:",
+            "options": [
+              "Arrow side",
+              "Other side",
+              "Field only",
+              "Nowhere"
+            ],
+            "answer": "B",
+            "explanation": "Above line = other side."
+          },
+          {
+            "q": "A triangle symbol = :",
+            "options": [
+              "Groove weld",
+              "Fillet weld",
+              "Plug weld",
+              "Seam weld"
+            ],
+            "answer": "B",
+            "explanation": "Triangle = fillet weld."
+          },
+          {
+            "q": "Fillet weld size is placed:",
+            "options": [
+              "Right of the symbol",
+              "Left of the symbol",
+              "In the tail",
+              "Above the arrow"
+            ],
+            "answer": "B",
+            "explanation": "Size (leg) goes to the left of the fillet triangle."
+          },
+          {
+            "q": "'Weld all around' symbol:",
+            "options": [
+              "Filled flag",
+              "Filled circle at arrow bend",
+              "Dashed box",
+              "Open square"
+            ],
+            "answer": "B",
+            "explanation": "Filled circle at the arrow's bend."
+          },
+          {
+            "q": "Field-weld symbol:",
+            "options": [
+              "Filled circle",
+              "Filled flag",
+              "Triangle",
+              "Tail"
+            ],
+            "answer": "B",
+            "explanation": "Flag = field weld."
+          },
+          {
+            "q": "The tail of the welding symbol holds:",
+            "options": [
+              "Gas color",
+              "Process/specification notes",
+              "Welder age",
+              "Lens shade"
+            ],
+            "answer": "B",
+            "explanation": "Process or specification references."
+          },
+          {
+            "q": "A groove weld is used mainly to achieve:",
+            "options": [
+              "Surface color",
+              "Full-penetration joints",
+              "Cheaper welds",
+              "Thin tack welds"
+            ],
+            "answer": "B",
+            "explanation": "Groove welds (prepared edges) allow deeper/full penetration."
+          },
+          {
+            "q": "At scale 1:4, a 2-in drawing line is a real length of:",
+            "options": [
+              "0.5 in",
+              "2 in",
+              "8 in",
+              "4 in"
+            ],
+            "answer": "C",
+            "explanation": "Real = 2 × 4 = 8 in."
+          },
+          {
+            "q": "Convert 0.25 in to a fraction:",
+            "options": [
+              "1/2",
+              "1/4",
+              "1/8",
+              "3/8"
+            ],
+            "answer": "B",
+            "explanation": "0.25 = 1/4."
+          },
+          {
+            "q": "From a 20-ft bar, number of full 4-ft pieces (ignore kerf):",
+            "options": [
+              "4",
+              "5",
+              "6",
+              "3"
+            ],
+            "answer": "B",
+            "explanation": "20 ÷ 4 = 5 pieces."
+          },
+          {
+            "q": "Convert 3/8 to a decimal:",
+            "options": [
+              "0.375",
+              "0.38",
+              "0.83",
+              "0.3"
+            ],
+            "answer": "A",
+            "explanation": "3 ÷ 8 = 0.375."
+          },
+          {
+            "q": "A dimension reading 2-1/2 in equals in decimal:",
+            "options": [
+              "2.25",
+              "2.5",
+              "2.12",
+              "2.75"
+            ],
+            "answer": "B",
+            "explanation": "1/2 = 0.5, so 2-1/2 = 2.5."
+          },
+          {
+            "q": "The bill of materials on a drawing lists:",
+            "options": [
+              "Only the scale",
+              "Every piece needed to build the part",
+              "The welder's hours",
+              "Gas pressures"
+            ],
+            "answer": "B",
+            "explanation": "It itemizes all parts/material required."
+          },
+          {
+            "q": "A bevel prepared on a plate edge is used for a:",
+            "options": [
+              "Fillet weld",
+              "Groove weld",
+              "Tack weld",
+              "Spot weld"
+            ],
+            "answer": "B",
+            "explanation": "Bevels prepare edges for groove welds and penetration."
+          },
+          {
+            "q": "Reading a tape to 1/16 inch matters because:",
+            "options": [
+              "It looks professional",
+              "Layout errors become cutting errors",
+              "It sets amperage",
+              "It changes the scale"
+            ],
+            "answer": "B",
+            "explanation": "Accurate measurement prevents cut and fit-up errors."
+          }
+        ]
+      },
+      "assessment_details": [
+        {
+          "type": "quiz",
+          "question_count": 15
+        },
+        {
+          "type": "module_test",
+          "question_count": 30
+        }
+      ],
+      "learning_objectives_module": [
+        "Perform welder's math: fractions, decimals, percentages, and unit conversions.",
+        "Apply geometry and formulas to calculate lengths, areas, angles and material needs.",
+        "Read and interpret orthographic and isometric fabrication drawings.",
+        "Interpret AWS welding symbols, including the reference line, arrow and weld-type symbols.",
+        "Lay out a part accurately from a blueprint."
+      ]
+    },
+    {
+      "module_number": 3,
+      "title": "Welding Metallurgy",
+      "week_start": 5,
+      "week_end": 6,
+      "description": null,
+      "topics": [
+        "Welding Metallurgy",
+        "Ferrous Metals",
+        "Nonferrous Metals",
+        "Steel Classification",
+        "Heat Treatment",
+        "Metal Properties",
+        "Thermal Expansion",
+        "Distortion",
+        "Weldability",
+        "Metal Identification",
+        "15 Questions",
+        "35 Questions"
+      ],
+      "labs_and_practical_activities": [
+        "Virtual Lab"
+      ],
+      "assessments": [
+        "Quiz",
+        "Module Test"
+      ],
+      "source_content": [
+        "Module 3 (Weeks 5–6)",
+        "Welding Metallurgy",
+        "Topics",
+        "Ferrous Metals",
+        "Nonferrous Metals",
+        "Steel Classification",
+        "Heat Treatment",
+        "Metal Properties",
+        "Thermal Expansion",
+        "Distortion",
+        "Weldability",
+        "Virtual Lab",
+        "Metal Identification",
+        "Quiz",
+        "15 Questions",
+        "Module Test",
+        "35 Questions"
+      ],
+      "weeks": [
+        {
+          "week_number": 5,
+          "title": "Welding Metallurgy — Week 5",
+          "module_number": 3,
+          "weekly_focus_explicit": false,
+          "quiz_title": null,
+          "weekly_quiz": null,
+          "content_source": "module_level_only",
+          "warm_up": null,
+          "instructor_overview": null,
+          "learning_objectives": [],
+          "lesson_content": {
+            "topics": [],
+            "lessons": []
+          },
+          "vocabulary": [],
+          "practice": [],
+          "assignment": null,
+          "components": [
+            "warm_up",
+            "instructor_overview",
+            "learning_objectives",
+            "lesson_content",
+            "vocabulary",
+            "practice",
+            "assignment",
+            "weekly_quiz"
+          ]
+        },
+        {
+          "week_number": 6,
+          "title": "Welding Metallurgy — Week 6",
+          "module_number": 3,
+          "weekly_focus_explicit": false,
+          "quiz_title": null,
+          "weekly_quiz": null,
+          "content_source": "module_level_only",
+          "warm_up": null,
+          "instructor_overview": null,
+          "learning_objectives": [],
+          "lesson_content": {
+            "topics": [],
+            "lessons": []
+          },
+          "vocabulary": [],
+          "practice": [],
+          "assignment": null,
+          "components": [
+            "warm_up",
+            "instructor_overview",
+            "learning_objectives",
+            "lesson_content",
+            "vocabulary",
+            "practice",
+            "assignment",
+            "weekly_quiz"
+          ]
+        }
+      ],
+      "module_test": {
+        "title": "Module Test",
+        "question_count": 35,
+        "answer_explanations": null,
+        "practical_component": false
+      },
+      "assessment_details": [
+        {
+          "type": "quiz",
+          "question_count": 15
+        },
+        {
+          "type": "module_test",
+          "question_count": 35
+        }
+      ]
+    },
+    {
+      "module_number": 4,
+      "title": "Shielded Metal Arc Welding (SMAW)",
+      "week_start": 7,
+      "week_end": 8,
+      "description": null,
+      "topics": [
+        "Shielded Metal Arc Welding (SMAW)",
+        "Equipment Setup",
+        "Electrodes",
+        "Arc Characteristics",
+        "Weld Positions",
+        "Joint Preparation",
+        "Fillet Welds",
+        "Groove Welds",
+        "Weld Defects",
+        "Virtual Welding Lab",
+        "Stick Welding Simulation",
+        "15 Questions",
+        "35 Questions"
+      ],
+      "labs_and_practical_activities": [
+        "Virtual Welding Lab",
+        "Stick Welding Simulation"
+      ],
+      "assessments": [
+        "Quiz",
+        "Module Test"
+      ],
+      "source_content": [
+        "Module 4 (Weeks 7–8)",
+        "Shielded Metal Arc Welding (SMAW)",
+        "Topics",
+        "Equipment Setup",
+        "Electrodes",
+        "Arc Characteristics",
+        "Weld Positions",
+        "Joint Preparation",
+        "Fillet Welds",
+        "Groove Welds",
+        "Weld Defects",
+        "Virtual Welding Lab",
+        "Stick Welding Simulation",
+        "Quiz",
+        "15 Questions",
+        "Module Test",
+        "35 Questions"
+      ],
+      "weeks": [
+        {
+          "week_number": 7,
+          "title": "Shielded Metal Arc Welding (SMAW) — Week 7",
+          "module_number": 4,
+          "weekly_focus_explicit": false,
+          "quiz_title": null,
+          "weekly_quiz": null,
+          "content_source": "module_level_only",
+          "warm_up": null,
+          "instructor_overview": null,
+          "learning_objectives": [],
+          "lesson_content": {
+            "topics": [],
+            "lessons": []
+          },
+          "vocabulary": [],
+          "practice": [],
+          "assignment": null,
+          "components": [
+            "warm_up",
+            "instructor_overview",
+            "learning_objectives",
+            "lesson_content",
+            "vocabulary",
+            "practice",
+            "assignment",
+            "weekly_quiz"
+          ]
+        },
+        {
+          "week_number": 8,
+          "title": "Shielded Metal Arc Welding (SMAW) — Week 8",
+          "module_number": 4,
+          "weekly_focus_explicit": false,
+          "quiz_title": null,
+          "weekly_quiz": null,
+          "content_source": "module_level_only",
+          "warm_up": null,
+          "instructor_overview": null,
+          "learning_objectives": [],
+          "lesson_content": {
+            "topics": [],
+            "lessons": []
+          },
+          "vocabulary": [],
+          "practice": [],
+          "assignment": null,
+          "components": [
+            "warm_up",
+            "instructor_overview",
+            "learning_objectives",
+            "lesson_content",
+            "vocabulary",
+            "practice",
+            "assignment",
+            "weekly_quiz"
+          ]
+        }
+      ],
+      "module_test": {
+        "title": "Module Test",
+        "question_count": 35,
+        "answer_explanations": null,
+        "practical_component": false
+      },
+      "assessment_details": [
+        {
+          "type": "quiz",
+          "question_count": 15
+        },
+        {
+          "type": "module_test",
+          "question_count": 35
+        }
+      ]
+    },
+    {
+      "module_number": 5,
+      "title": "Gas Metal Arc Welding (GMAW/MIG)",
+      "week_start": 9,
+      "week_end": 10,
+      "description": null,
+      "topics": [
+        "Gas Metal Arc Welding (GMAW/MIG)",
+        "MIG Equipment",
+        "Shielding Gases",
+        "Wire Feed Systems",
+        "Transfer Modes",
+        "Joint Design",
+        "Welding Parameters",
+        "Troubleshooting",
+        "Virtual Welding Lab",
+        "MIG Welding Simulator",
+        "15 Questions",
+        "35 Questions"
+      ],
+      "labs_and_practical_activities": [
+        "Virtual Welding Lab"
+      ],
+      "assessments": [
+        "Quiz",
+        "Module Test"
+      ],
+      "source_content": [
+        "Module 5 (Weeks 9–10)",
+        "Gas Metal Arc Welding (GMAW/MIG)",
+        "Topics",
+        "MIG Equipment",
+        "Shielding Gases",
+        "Wire Feed Systems",
+        "Transfer Modes",
+        "Joint Design",
+        "Welding Parameters",
+        "Troubleshooting",
+        "Virtual Welding Lab",
+        "MIG Welding Simulator",
+        "Quiz",
+        "15 Questions",
+        "Module Test",
+        "35 Questions"
+      ],
+      "weeks": [
+        {
+          "week_number": 9,
+          "title": "Gas Metal Arc Welding (GMAW/MIG) — Week 9",
+          "module_number": 5,
+          "weekly_focus_explicit": false,
+          "quiz_title": null,
+          "weekly_quiz": null,
+          "content_source": "module_level_only",
+          "warm_up": null,
+          "instructor_overview": null,
+          "learning_objectives": [],
+          "lesson_content": {
+            "topics": [],
+            "lessons": []
+          },
+          "vocabulary": [],
+          "practice": [],
+          "assignment": null,
+          "components": [
+            "warm_up",
+            "instructor_overview",
+            "learning_objectives",
+            "lesson_content",
+            "vocabulary",
+            "practice",
+            "assignment",
+            "weekly_quiz"
+          ]
+        },
+        {
+          "week_number": 10,
+          "title": "Gas Metal Arc Welding (GMAW/MIG) — Week 10",
+          "module_number": 5,
+          "weekly_focus_explicit": false,
+          "quiz_title": null,
+          "weekly_quiz": null,
+          "content_source": "module_level_only",
+          "warm_up": null,
+          "instructor_overview": null,
+          "learning_objectives": [],
+          "lesson_content": {
+            "topics": [],
+            "lessons": []
+          },
+          "vocabulary": [],
+          "practice": [],
+          "assignment": null,
+          "components": [
+            "warm_up",
+            "instructor_overview",
+            "learning_objectives",
+            "lesson_content",
+            "vocabulary",
+            "practice",
+            "assignment",
+            "weekly_quiz"
+          ]
+        }
+      ],
+      "module_test": {
+        "title": "Module Test",
+        "question_count": 35,
+        "answer_explanations": null,
+        "practical_component": false
+      },
+      "assessment_details": [
+        {
+          "type": "quiz",
+          "question_count": 15
+        },
+        {
+          "type": "module_test",
+          "question_count": 35
+        }
+      ]
+    },
+    {
+      "module_number": 6,
+      "title": "Gas Tungsten Arc Welding (GTAW/TIG)",
+      "week_start": 11,
+      "week_end": 12,
+      "description": null,
+      "topics": [
+        "Gas Tungsten Arc Welding (GTAW/TIG)",
+        "TIG Equipment",
+        "Tungsten Electrodes",
+        "Shielding Gases",
+        "Filler Rods",
+        "Precision Welding",
+        "Aluminum Welding",
+        "Stainless Steel Welding",
+        "TIG Welding Simulation",
+        "Midterm Examination",
+        "100 Questions",
+        "Passing Score: 80%"
+      ],
+      "labs_and_practical_activities": [
+        "Virtual Lab",
+        "TIG Welding Simulation"
+      ],
+      "assessments": [
+        "Midterm Examination"
+      ],
+      "source_content": [
+        "Module 6 (Weeks 11–12)",
+        "Gas Tungsten Arc Welding (GTAW/TIG)",
+        "Topics",
+        "TIG Equipment",
+        "Tungsten Electrodes",
+        "Shielding Gases",
+        "Filler Rods",
+        "Precision Welding",
+        "Aluminum Welding",
+        "Stainless Steel Welding",
+        "Virtual Lab",
+        "TIG Welding Simulation",
+        "Midterm Examination",
+        "100 Questions",
+        "Passing Score: 80%"
+      ],
+      "weeks": [
+        {
+          "week_number": 11,
+          "title": "Gas Tungsten Arc Welding (GTAW/TIG) — Week 11",
+          "module_number": 6,
+          "weekly_focus_explicit": false,
+          "quiz_title": null,
+          "weekly_quiz": null,
+          "content_source": "module_level_only",
+          "warm_up": null,
+          "instructor_overview": null,
+          "learning_objectives": [],
+          "lesson_content": {
+            "topics": [],
+            "lessons": []
+          },
+          "vocabulary": [],
+          "practice": [],
+          "assignment": null,
+          "components": [
+            "warm_up",
+            "instructor_overview",
+            "learning_objectives",
+            "lesson_content",
+            "vocabulary",
+            "practice",
+            "assignment",
+            "weekly_quiz"
+          ]
+        },
+        {
+          "week_number": 12,
+          "title": "Gas Tungsten Arc Welding (GTAW/TIG) — Week 12",
+          "module_number": 6,
+          "weekly_focus_explicit": false,
+          "quiz_title": null,
+          "weekly_quiz": null,
+          "content_source": "module_level_only",
+          "warm_up": null,
+          "instructor_overview": null,
+          "learning_objectives": [],
+          "lesson_content": {
+            "topics": [],
+            "lessons": []
+          },
+          "vocabulary": [],
+          "practice": [],
+          "assignment": null,
+          "components": [
+            "warm_up",
+            "instructor_overview",
+            "learning_objectives",
+            "lesson_content",
+            "vocabulary",
+            "practice",
+            "assignment",
+            "weekly_quiz"
+          ]
+        }
+      ],
+      "module_test": null
+    },
+    {
+      "module_number": 7,
+      "title": "Flux-Cored Arc Welding (FCAW)",
+      "week_start": 13,
+      "week_end": 14,
+      "description": null,
+      "topics": [
+        "Flux-Cored Arc Welding (FCAW)",
+        "FCAW Equipment",
+        "Wire Selection",
+        "Shielding Methods",
+        "Productivity",
+        "Weld Quality",
+        "Common Applications",
+        "Flux-Core Welding Simulation",
+        "15 Questions",
+        "35 Questions"
+      ],
+      "labs_and_practical_activities": [
+        "Virtual Lab",
+        "Flux-Core Welding Simulation"
+      ],
+      "assessments": [
+        "Quiz",
+        "Module Test"
+      ],
+      "source_content": [
+        "Module 7 (Weeks 13–14)",
+        "Flux-Cored Arc Welding (FCAW)",
+        "Topics",
+        "FCAW Equipment",
+        "Wire Selection",
+        "Shielding Methods",
+        "Productivity",
+        "Weld Quality",
+        "Common Applications",
+        "Virtual Lab",
+        "Flux-Core Welding Simulation",
+        "Quiz",
+        "15 Questions",
+        "Module Test",
+        "35 Questions"
+      ],
+      "weeks": [
+        {
+          "week_number": 13,
+          "title": "Flux-Cored Arc Welding (FCAW) — Week 13",
+          "module_number": 7,
+          "weekly_focus_explicit": false,
+          "quiz_title": null,
+          "weekly_quiz": null,
+          "content_source": "module_level_only",
+          "warm_up": null,
+          "instructor_overview": null,
+          "learning_objectives": [],
+          "lesson_content": {
+            "topics": [],
+            "lessons": []
+          },
+          "vocabulary": [],
+          "practice": [],
+          "assignment": null,
+          "components": [
+            "warm_up",
+            "instructor_overview",
+            "learning_objectives",
+            "lesson_content",
+            "vocabulary",
+            "practice",
+            "assignment",
+            "weekly_quiz"
+          ]
+        },
+        {
+          "week_number": 14,
+          "title": "Flux-Cored Arc Welding (FCAW) — Week 14",
+          "module_number": 7,
+          "weekly_focus_explicit": false,
+          "quiz_title": null,
+          "weekly_quiz": null,
+          "content_source": "module_level_only",
+          "warm_up": null,
+          "instructor_overview": null,
+          "learning_objectives": [],
+          "lesson_content": {
+            "topics": [],
+            "lessons": []
+          },
+          "vocabulary": [],
+          "practice": [],
+          "assignment": null,
+          "components": [
+            "warm_up",
+            "instructor_overview",
+            "learning_objectives",
+            "lesson_content",
+            "vocabulary",
+            "practice",
+            "assignment",
+            "weekly_quiz"
+          ]
+        }
+      ],
+      "module_test": {
+        "title": "Module Test",
+        "question_count": 35,
+        "answer_explanations": null,
+        "practical_component": false
+      },
+      "assessment_details": [
+        {
+          "type": "quiz",
+          "question_count": 15
+        },
+        {
+          "type": "module_test",
+          "question_count": 35
+        }
+      ]
+    },
+    {
+      "module_number": 8,
+      "title": "Oxy-Fuel Cutting and Plasma Cutting",
+      "week_start": 15,
+      "week_end": 16,
+      "description": null,
+      "topics": [
+        "Oxy-Fuel Cutting and Plasma Cutting",
+        "Oxy-Fuel Equipment",
+        "Plasma Arc Cutting",
+        "Torch Setup",
+        "Flame Adjustment",
+        "Cutting Safety",
+        "Metal Preparation",
+        "Equipment Maintenance",
+        "Thermal Cutting Operations",
+        "15 Questions",
+        "35 Questions"
+      ],
+      "labs_and_practical_activities": [
+        "Virtual Lab"
+      ],
+      "assessments": [
+        "Quiz",
+        "Module Test"
+      ],
+      "source_content": [
+        "Module 8 (Weeks 15–16)",
+        "Oxy-Fuel Cutting and Plasma Cutting",
+        "Topics",
+        "Oxy-Fuel Equipment",
+        "Plasma Arc Cutting",
+        "Torch Setup",
+        "Flame Adjustment",
+        "Cutting Safety",
+        "Metal Preparation",
+        "Equipment Maintenance",
+        "Virtual Lab",
+        "Thermal Cutting Operations",
+        "Quiz",
+        "15 Questions",
+        "Module Test",
+        "35 Questions"
+      ],
+      "weeks": [
+        {
+          "week_number": 15,
+          "title": "Oxy-Fuel Cutting and Plasma Cutting — Week 15",
+          "module_number": 8,
+          "weekly_focus_explicit": false,
+          "quiz_title": null,
+          "weekly_quiz": null,
+          "content_source": "module_level_only",
+          "warm_up": null,
+          "instructor_overview": null,
+          "learning_objectives": [],
+          "lesson_content": {
+            "topics": [],
+            "lessons": []
+          },
+          "vocabulary": [],
+          "practice": [],
+          "assignment": null,
+          "components": [
+            "warm_up",
+            "instructor_overview",
+            "learning_objectives",
+            "lesson_content",
+            "vocabulary",
+            "practice",
+            "assignment",
+            "weekly_quiz"
+          ]
+        },
+        {
+          "week_number": 16,
+          "title": "Oxy-Fuel Cutting and Plasma Cutting — Week 16",
+          "module_number": 8,
+          "weekly_focus_explicit": false,
+          "quiz_title": null,
+          "weekly_quiz": null,
+          "content_source": "module_level_only",
+          "warm_up": null,
+          "instructor_overview": null,
+          "learning_objectives": [],
+          "lesson_content": {
+            "topics": [],
+            "lessons": []
+          },
+          "vocabulary": [],
+          "practice": [],
+          "assignment": null,
+          "components": [
+            "warm_up",
+            "instructor_overview",
+            "learning_objectives",
+            "lesson_content",
+            "vocabulary",
+            "practice",
+            "assignment",
+            "weekly_quiz"
+          ]
+        }
+      ],
+      "module_test": {
+        "title": "Module Test",
+        "question_count": 35,
+        "answer_explanations": null,
+        "practical_component": false
+      },
+      "assessment_details": [
+        {
+          "type": "quiz",
+          "question_count": 15
+        },
+        {
+          "type": "module_test",
+          "question_count": 35
+        }
+      ]
+    },
+    {
+      "module_number": 9,
+      "title": "Welding Inspection and Quality Control",
+      "week_start": 17,
+      "week_end": 18,
+      "description": null,
+      "topics": [
+        "Welding Inspection and Quality Control",
+        "Visual Inspection",
+        "Weld Defects",
+        "Destructive Testing",
+        "Nondestructive Testing (NDT)",
+        "Welding Codes",
+        "AWS Standards",
+        "Quality Assurance",
+        "Documentation",
+        "Weld Inspection Simulation",
+        "15 Questions",
+        "35 Questions"
+      ],
+      "labs_and_practical_activities": [
+        "Virtual Lab",
+        "Weld Inspection Simulation"
+      ],
+      "assessments": [
+        "Quiz",
+        "Module Test"
+      ],
+      "source_content": [
+        "Module 9 (Weeks 17–18)",
+        "Welding Inspection and Quality Control",
+        "Topics",
+        "Visual Inspection",
+        "Weld Defects",
+        "Destructive Testing",
+        "Nondestructive Testing (NDT)",
+        "Welding Codes",
+        "AWS Standards",
+        "Quality Assurance",
+        "Documentation",
+        "Virtual Lab",
+        "Weld Inspection Simulation",
+        "Quiz",
+        "15 Questions",
+        "Module Test",
+        "35 Questions"
+      ],
+      "weeks": [
+        {
+          "week_number": 17,
+          "title": "Welding Inspection and Quality Control — Week 17",
+          "module_number": 9,
+          "weekly_focus_explicit": false,
+          "quiz_title": null,
+          "weekly_quiz": null,
+          "content_source": "module_level_only",
+          "warm_up": null,
+          "instructor_overview": null,
+          "learning_objectives": [],
+          "lesson_content": {
+            "topics": [],
+            "lessons": []
+          },
+          "vocabulary": [],
+          "practice": [],
+          "assignment": null,
+          "components": [
+            "warm_up",
+            "instructor_overview",
+            "learning_objectives",
+            "lesson_content",
+            "vocabulary",
+            "practice",
+            "assignment",
+            "weekly_quiz"
+          ]
+        },
+        {
+          "week_number": 18,
+          "title": "Welding Inspection and Quality Control — Week 18",
+          "module_number": 9,
+          "weekly_focus_explicit": false,
+          "quiz_title": null,
+          "weekly_quiz": null,
+          "content_source": "module_level_only",
+          "warm_up": null,
+          "instructor_overview": null,
+          "learning_objectives": [],
+          "lesson_content": {
+            "topics": [],
+            "lessons": []
+          },
+          "vocabulary": [],
+          "practice": [],
+          "assignment": null,
+          "components": [
+            "warm_up",
+            "instructor_overview",
+            "learning_objectives",
+            "lesson_content",
+            "vocabulary",
+            "practice",
+            "assignment",
+            "weekly_quiz"
+          ]
+        }
+      ],
+      "module_test": {
+        "title": "Module Test",
+        "question_count": 35,
+        "answer_explanations": null,
+        "practical_component": false
+      },
+      "assessment_details": [
+        {
+          "type": "quiz",
+          "question_count": 15
+        },
+        {
+          "type": "module_test",
+          "question_count": 35
+        }
+      ]
+    },
+    {
+      "module_number": 10,
+      "title": "Fabrication and Structural Welding",
+      "week_start": 19,
+      "week_end": 20,
+      "description": null,
+      "topics": [
+        "Fabrication and Structural Welding",
+        "Structural Steel",
+        "Pipe Welding Fundamentals",
+        "Fabrication Techniques",
+        "Welding Fixtures",
+        "Fit-Up Procedures",
+        "Distortion Control",
+        "Welding Sequencing",
+        "Structural Fabrication Project",
+        "15 Questions",
+        "35 Questions"
+      ],
+      "labs_and_practical_activities": [
+        "Virtual Lab",
+        "Structural Fabrication Project"
+      ],
+      "assessments": [
+        "Quiz",
+        "Module Test"
+      ],
+      "source_content": [
+        "Module 10 (Weeks 19–20)",
+        "Fabrication and Structural Welding",
+        "Topics",
+        "Structural Steel",
+        "Pipe Welding Fundamentals",
+        "Fabrication Techniques",
+        "Welding Fixtures",
+        "Fit-Up Procedures",
+        "Distortion Control",
+        "Welding Sequencing",
+        "Virtual Lab",
+        "Structural Fabrication Project",
+        "Quiz",
+        "15 Questions",
+        "Module Test",
+        "35 Questions"
+      ],
+      "weeks": [
+        {
+          "week_number": 19,
+          "title": "Fabrication and Structural Welding — Week 19",
+          "module_number": 10,
+          "weekly_focus_explicit": false,
+          "quiz_title": null,
+          "weekly_quiz": null,
+          "content_source": "module_level_only",
+          "warm_up": null,
+          "instructor_overview": null,
+          "learning_objectives": [],
+          "lesson_content": {
+            "topics": [],
+            "lessons": []
+          },
+          "vocabulary": [],
+          "practice": [],
+          "assignment": null,
+          "components": [
+            "warm_up",
+            "instructor_overview",
+            "learning_objectives",
+            "lesson_content",
+            "vocabulary",
+            "practice",
+            "assignment",
+            "weekly_quiz"
+          ]
+        },
+        {
+          "week_number": 20,
+          "title": "Fabrication and Structural Welding — Week 20",
+          "module_number": 10,
+          "weekly_focus_explicit": false,
+          "quiz_title": null,
+          "weekly_quiz": null,
+          "content_source": "module_level_only",
+          "warm_up": null,
+          "instructor_overview": null,
+          "learning_objectives": [],
+          "lesson_content": {
+            "topics": [],
+            "lessons": []
+          },
+          "vocabulary": [],
+          "practice": [],
+          "assignment": null,
+          "components": [
+            "warm_up",
+            "instructor_overview",
+            "learning_objectives",
+            "lesson_content",
+            "vocabulary",
+            "practice",
+            "assignment",
+            "weekly_quiz"
+          ]
+        }
+      ],
+      "module_test": {
+        "title": "Module Test",
+        "question_count": 35,
+        "answer_explanations": null,
+        "practical_component": false
+      },
+      "assessment_details": [
+        {
+          "type": "quiz",
+          "question_count": 15
+        },
+        {
+          "type": "module_test",
+          "question_count": 35
+        }
+      ]
+    },
+    {
+      "module_number": 11,
+      "title": "Professional Skills and Welding Career Readiness",
+      "week_start": 21,
+      "week_end": 22,
+      "description": null,
+      "topics": [
+        "Professional Skills and Welding Career Readiness",
+        "Communication Skills",
+        "Teamwork",
+        "Work Orders",
+        "Estimating Materials",
+        "Project Planning",
+        "Resume Development",
+        "Interview Preparation",
+        "Professional Ethics",
+        "Apprenticeships",
+        "Entrepreneurship",
+        "Capstone Project",
+        "Blueprint interpretation",
+        "Material selection",
+        "Weld procedure selection",
+        "Equipment list",
+        "Safety plan",
+        "Fabrication sequence",
+        "Weld inspection checklist",
+        "Cost estimate",
+        "Final presentation",
+        "15 Questions",
+        "35 Questions"
+      ],
+      "labs_and_practical_activities": [
+        "Project Planning",
+        "Capstone Project",
+        "Students develop a complete welding fabrication project that includes:"
+      ],
+      "assessments": [
+        "Capstone Project",
+        "Final presentation",
+        "Quiz",
+        "Module Test"
+      ],
+      "source_content": [
+        "Module 11 (Weeks 21–22)",
+        "Professional Skills and Welding Career Readiness",
+        "Topics",
+        "Communication Skills",
+        "Teamwork",
+        "Work Orders",
+        "Estimating Materials",
+        "Project Planning",
+        "Resume Development",
+        "Interview Preparation",
+        "Professional Ethics",
+        "Apprenticeships",
+        "Entrepreneurship",
+        "Capstone Project",
+        "Students develop a complete welding fabrication project that includes:",
+        "Blueprint interpretation",
+        "Material selection",
+        "Weld procedure selection",
+        "Equipment list",
+        "Safety plan",
+        "Fabrication sequence",
+        "Weld inspection checklist",
+        "Cost estimate",
+        "Final presentation",
+        "Quiz",
+        "15 Questions",
+        "Module Test",
+        "35 Questions"
+      ],
+      "weeks": [
+        {
+          "week_number": 21,
+          "title": "Professional Skills and Welding Career Readiness — Week 21",
+          "module_number": 11,
+          "weekly_focus_explicit": false,
+          "quiz_title": null,
+          "weekly_quiz": null,
+          "content_source": "module_level_only",
+          "warm_up": null,
+          "instructor_overview": null,
+          "learning_objectives": [],
+          "lesson_content": {
+            "topics": [],
+            "lessons": []
+          },
+          "vocabulary": [],
+          "practice": [],
+          "assignment": null,
+          "components": [
+            "warm_up",
+            "instructor_overview",
+            "learning_objectives",
+            "lesson_content",
+            "vocabulary",
+            "practice",
+            "assignment",
+            "weekly_quiz"
+          ]
+        },
+        {
+          "week_number": 22,
+          "title": "Professional Skills and Welding Career Readiness — Week 22",
+          "module_number": 11,
+          "weekly_focus_explicit": false,
+          "quiz_title": null,
+          "weekly_quiz": null,
+          "content_source": "module_level_only",
+          "warm_up": null,
+          "instructor_overview": null,
+          "learning_objectives": [],
+          "lesson_content": {
+            "topics": [],
+            "lessons": []
+          },
+          "vocabulary": [],
+          "practice": [],
+          "assignment": null,
+          "components": [
+            "warm_up",
+            "instructor_overview",
+            "learning_objectives",
+            "lesson_content",
+            "vocabulary",
+            "practice",
+            "assignment",
+            "weekly_quiz"
+          ]
+        }
+      ],
+      "module_test": {
+        "title": "Module Test",
+        "question_count": 35,
+        "answer_explanations": null,
+        "practical_component": false
+      },
+      "assessment_details": [
+        {
+          "type": "quiz",
+          "question_count": 15
+        },
+        {
+          "type": "module_test",
+          "question_count": 35
+        }
+      ]
+    },
+    {
+      "module_number": 12,
+      "title": "National Welding Certification Review",
+      "week_start": 23,
+      "week_end": 24,
+      "description": null,
+      "topics": [
+        "National Welding Certification Review",
+        "Welding Safety Review",
+        "Blueprint Review",
+        "Metallurgy Review",
+        "SMAW Review",
+        "GMAW Review",
+        "GTAW Review",
+        "FCAW Review",
+        "Cutting Processes Review",
+        "Welding Inspection Review",
+        "Welding Mathematics Review",
+        "Certification Exam Strategies",
+        "Time Management",
+        "Practice Activities",
+        "Comprehensive Review Sessions",
+        "AI Tutoring",
+        "Timed Practice Exams",
+        "Weak Area Remediation",
+        "Personalized Study Plans",
+        "Final Certification Readiness Examination",
+        "150 Questions",
+        "Passing Score: 85%",
+        "Weekly Assessment System",
+        "Weekly Knowledge Quiz",
+        "10–15 Questions",
+        "Immediate Feedback",
+        "Unlimited Attempts",
+        "AI Explanations",
+        "Vocabulary Reinforcement",
+        "25–35 Questions",
+        "Welding Procedure Questions",
+        "Safety Scenarios",
+        "Blueprint Interpretation",
+        "Equipment Identification",
+        "Weld Defect Analysis",
+        "Welding Calculations",
+        "100 Questions",
+        "Welding Safety",
+        "Blueprint Reading",
+        "Welding Mathematics",
+        "Metallurgy",
+        "SMAW",
+        "GMAW",
+        "GTAW",
+        "Passing Score: 80%",
+        "Multiple Choice",
+        "Welding Symbols",
+        "Welding Procedure Scenarios",
+        "Weld Defect Diagnosis",
+        "Inspection Reports",
+        "Safety Compliance",
+        "Fabrication Planning",
+        "Welding Codes",
+        "Virtual Welding Labs",
+        "Welding Shop Safety Inspection",
+        "Joint Preparation",
+        "SMAW Welding",
+        "GMAW Welding",
+        "GTAW Welding",
+        "FCAW Welding",
+        "Oxy-Fuel Cutting",
+        "Plasma Cutting",
+        "Weld Inspection",
+        "Structural Fabrication",
+        "Welding Procedure Qualification",
+        "Preventive Equipment Maintenance",
+        "Student Resources",
+        "Welding Glossary (500+ Technical Terms)",
+        "Welding Symbol Guide",
+        "Blueprint Reading Handbook",
+        "Welding Mathematics Reference",
+        "AWS Welding Code Overview",
+        "Welding Procedure Specification (WPS) Samples",
+        "Inspection Checklists",
+        "Interactive Flashcards",
+        "Practice Question Bank (1,500+ Questions)",
+        "Virtual Welding Lab Manual",
+        "AI Instructor",
+        "AI Welding Assistant",
+        "Certification Readiness Dashboard",
+        "Personalized Study Plan",
+        "Career Pathways",
+        "Welder",
+        "Structural Welder",
+        "Pipe Welder",
+        "MIG Welder",
+        "TIG Welder",
+        "Fabrication Technician",
+        "Metal Fabricator",
+        "Maintenance Welder",
+        "Welding Apprentice",
+        "Manufacturing Technician",
+        "Shipbuilding Welder",
+        "Aerospace Welding Technician",
+        "Construction Welder",
+        "Program Completion Requirements",
+        "Program Success Formula"
+      ],
+      "labs_and_practical_activities": [
+        "Practice Activities",
+        "Virtual Welding Lab Manual",
+        "Complete all virtual welding laboratory activities.",
+        "Successfully complete the capstone fabrication project.",
+        "By integrating industry-aligned instruction, virtual welding simulations, blueprint interpretation, adaptive AI tutoring, continuous assessment, and certification-focused review, this 24-week program equips students with the technical knowledge, practical problem-solving skills, safety awareness, and professional confidence needed to pursue nationally recognized welding certifications and begin successful careers in the welding and metal fabrication industry."
+      ],
+      "assessments": [
+        "Certification Exam Strategies",
+        "Final Certification Readiness Examination",
+        "Weekly Assessment System",
+        "Weekly Knowledge Quiz",
+        "Module Test",
+        "Midterm Assessment (Week 12)",
+        "Final Certification Readiness Assessment (Week 24)",
+        "Successfully complete the capstone fabrication project.",
+        "Pass the midterm examination.",
+        "Achieve at least 85% on the final certification readiness assessment.",
+        "By integrating industry-aligned instruction, virtual welding simulations, blueprint interpretation, adaptive AI tutoring, continuous assessment, and certification-focused review, this 24-week program equips students with the technical knowledge, practical problem-solving skills, safety awareness, and professional confidence needed to pursue nationally recognized welding certifications and begin successful careers in the welding and metal fabrication industry."
+      ],
+      "source_content": [
+        "Module 12 (Weeks 23–24)",
+        "National Welding Certification Review",
+        "Topics",
+        "Welding Safety Review",
+        "Blueprint Review",
+        "Metallurgy Review",
+        "SMAW Review",
+        "GMAW Review",
+        "GTAW Review",
+        "FCAW Review",
+        "Cutting Processes Review",
+        "Welding Inspection Review",
+        "Welding Mathematics Review",
+        "Certification Exam Strategies",
+        "Time Management",
+        "Practice Activities",
+        "Comprehensive Review Sessions",
+        "AI Tutoring",
+        "Timed Practice Exams",
+        "Weak Area Remediation",
+        "Personalized Study Plans",
+        "Final Certification Readiness Examination",
+        "150 Questions",
+        "Passing Score: 85%",
+        "Weekly Assessment System",
+        "Weekly Knowledge Quiz",
+        "Each week includes:",
+        "10–15 Questions",
+        "Immediate Feedback",
+        "Unlimited Attempts",
+        "AI Explanations",
+        "Vocabulary Reinforcement",
+        "Module Test",
+        "Each module concludes with:",
+        "25–35 Questions",
+        "Welding Procedure Questions",
+        "Safety Scenarios",
+        "Blueprint Interpretation",
+        "Equipment Identification",
+        "Weld Defect Analysis",
+        "Welding Calculations",
+        "Students must achieve 80% mastery before advancing.",
+        "Midterm Assessment (Week 12)",
+        "100 Questions",
+        "Content Includes:",
+        "Welding Safety",
+        "Blueprint Reading",
+        "Welding Mathematics",
+        "Metallurgy",
+        "SMAW",
+        "GMAW",
+        "GTAW",
+        "Passing Score: 80%",
+        "Final Certification Readiness Assessment (Week 24)",
+        "150 Questions",
+        "Includes:",
+        "Multiple Choice",
+        "Welding Symbols",
+        "Blueprint Interpretation",
+        "Equipment Identification",
+        "Welding Procedure Scenarios",
+        "Weld Defect Diagnosis",
+        "Inspection Reports",
+        "Safety Compliance",
+        "Fabrication Planning",
+        "Welding Codes",
+        "Passing Score: 85%",
+        "Virtual Welding Labs",
+        "Students complete immersive simulations including:",
+        "Welding Shop Safety Inspection",
+        "Blueprint Interpretation",
+        "Joint Preparation",
+        "SMAW Welding",
+        "GMAW Welding",
+        "GTAW Welding",
+        "FCAW Welding",
+        "Oxy-Fuel Cutting",
+        "Plasma Cutting",
+        "Weld Inspection",
+        "Weld Defect Analysis",
+        "Structural Fabrication",
+        "Welding Procedure Qualification",
+        "Preventive Equipment Maintenance",
+        "Student Resources",
+        "Students receive access to:",
+        "Welding Glossary (500+ Technical Terms)",
+        "Welding Symbol Guide",
+        "Blueprint Reading Handbook",
+        "Welding Mathematics Reference",
+        "AWS Welding Code Overview",
+        "Welding Procedure Specification (WPS) Samples",
+        "Inspection Checklists",
+        "Interactive Flashcards",
+        "Practice Question Bank (1,500+ Questions)",
+        "Virtual Welding Lab Manual",
+        "AI Instructor",
+        "AI Welding Assistant",
+        "Certification Readiness Dashboard",
+        "Personalized Study Plan",
+        "Career Pathways",
+        "Successful completion prepares students for entry-level positions such as:",
+        "Welder",
+        "Structural Welder",
+        "Pipe Welder",
+        "MIG Welder",
+        "TIG Welder",
+        "Fabrication Technician",
+        "Metal Fabricator",
+        "Maintenance Welder",
+        "Welding Apprentice",
+        "Manufacturing Technician",
+        "Shipbuilding Welder",
+        "Aerospace Welding Technician",
+        "Construction Welder",
+        "Program Completion Requirements",
+        "To successfully complete the program, students must:",
+        "Complete all 12 instructional modules.",
+        "Successfully complete all quizzes and module tests.",
+        "Earn an overall course average of 80% or higher.",
+        "Complete all virtual welding laboratory activities.",
+        "Successfully complete the capstone fabrication project.",
+        "Pass the midterm examination.",
+        "Achieve at least 85% on the final certification readiness assessment.",
+        "Upon successful completion, students receive a Certificate of Completion and a Welding Certification Readiness Report that identifies technical strengths, areas for improvement, and recommended next steps toward AWS, NCCER, or other nationally recognized welding certifications.",
+        "Program Success Formula",
+        "Learn → Practice → Simulate → Weld → Inspect → Assess → Receive AI Feedback → Master → Certify",
+        "By integrating industry-aligned instruction, virtual welding simulations, blueprint interpretation, adaptive AI tutoring, continuous assessment, and certification-focused review, this 24-week program equips students with the technical knowledge, practical problem-solving skills, safety awareness, and professional confidence needed to pursue nationally recognized welding certifications and begin successful careers in the welding and metal fabrication industry."
+      ],
+      "weeks": [
+        {
+          "week_number": 23,
+          "title": "National Welding Certification Review — Week 23",
+          "module_number": 12,
+          "weekly_focus_explicit": false,
+          "quiz_title": null,
+          "weekly_quiz": null,
+          "content_source": "module_level_only",
+          "warm_up": null,
+          "instructor_overview": null,
+          "learning_objectives": [],
+          "lesson_content": {
+            "topics": [],
+            "lessons": []
+          },
+          "vocabulary": [],
+          "practice": [],
+          "assignment": null,
+          "components": [
+            "warm_up",
+            "instructor_overview",
+            "learning_objectives",
+            "lesson_content",
+            "vocabulary",
+            "practice",
+            "assignment",
+            "weekly_quiz"
+          ]
+        },
+        {
+          "week_number": 24,
+          "title": "National Welding Certification Review — Week 24",
+          "module_number": 12,
+          "weekly_focus_explicit": false,
+          "quiz_title": null,
+          "weekly_quiz": null,
+          "content_source": "module_level_only",
+          "warm_up": null,
+          "instructor_overview": null,
+          "learning_objectives": [],
+          "lesson_content": {
+            "topics": [],
+            "lessons": []
+          },
+          "vocabulary": [],
+          "practice": [],
+          "assignment": null,
+          "components": [
+            "warm_up",
+            "instructor_overview",
+            "learning_objectives",
+            "lesson_content",
+            "vocabulary",
+            "practice",
+            "assignment",
+            "weekly_quiz"
+          ]
+        }
+      ],
+      "module_test": {
+        "title": "Module Test",
+        "question_count": 35,
+        "answer_explanations": null,
+        "practical_component": false
+      },
+      "assessment_details": [
+        {
+          "type": "module_test",
+          "question_count": 35
+        }
+      ]
+    }
+  ],
+  "weeks": [
+    {
+      "week_number": 1,
+      "title": "Introduction to Welding Technology — Week 1",
+      "module_number": 1,
+      "weekly_focus_explicit": false,
+      "quiz_title": null,
+      "weekly_quiz": null,
+      "content_source": "module_level_only"
+    },
+    {
+      "week_number": 2,
+      "title": "Introduction to Welding Technology — Week 2",
+      "module_number": 1,
+      "weekly_focus_explicit": false,
+      "quiz_title": null,
+      "weekly_quiz": null,
+      "content_source": "module_level_only"
+    },
+    {
+      "week_number": 3,
+      "title": "Welding Mathematics and Blueprint Reading — Week 3",
+      "module_number": 2,
+      "weekly_focus_explicit": false,
+      "quiz_title": null,
+      "weekly_quiz": null,
+      "content_source": "module_level_only"
+    },
+    {
+      "week_number": 4,
+      "title": "Welding Mathematics and Blueprint Reading — Week 4",
+      "module_number": 2,
+      "weekly_focus_explicit": false,
+      "quiz_title": null,
+      "weekly_quiz": null,
+      "content_source": "module_level_only"
+    },
+    {
+      "week_number": 5,
+      "title": "Welding Metallurgy — Week 5",
+      "module_number": 3,
+      "weekly_focus_explicit": false,
+      "quiz_title": null,
+      "weekly_quiz": null,
+      "content_source": "module_level_only"
+    },
+    {
+      "week_number": 6,
+      "title": "Welding Metallurgy — Week 6",
+      "module_number": 3,
+      "weekly_focus_explicit": false,
+      "quiz_title": null,
+      "weekly_quiz": null,
+      "content_source": "module_level_only"
+    },
+    {
+      "week_number": 7,
+      "title": "Shielded Metal Arc Welding (SMAW) — Week 7",
+      "module_number": 4,
+      "weekly_focus_explicit": false,
+      "quiz_title": null,
+      "weekly_quiz": null,
+      "content_source": "module_level_only"
+    },
+    {
+      "week_number": 8,
+      "title": "Shielded Metal Arc Welding (SMAW) — Week 8",
+      "module_number": 4,
+      "weekly_focus_explicit": false,
+      "quiz_title": null,
+      "weekly_quiz": null,
+      "content_source": "module_level_only"
+    },
+    {
+      "week_number": 9,
+      "title": "Gas Metal Arc Welding (GMAW/MIG) — Week 9",
+      "module_number": 5,
+      "weekly_focus_explicit": false,
+      "quiz_title": null,
+      "weekly_quiz": null,
+      "content_source": "module_level_only"
+    },
+    {
+      "week_number": 10,
+      "title": "Gas Metal Arc Welding (GMAW/MIG) — Week 10",
+      "module_number": 5,
+      "weekly_focus_explicit": false,
+      "quiz_title": null,
+      "weekly_quiz": null,
+      "content_source": "module_level_only"
+    },
+    {
+      "week_number": 11,
+      "title": "Gas Tungsten Arc Welding (GTAW/TIG) — Week 11",
+      "module_number": 6,
+      "weekly_focus_explicit": false,
+      "quiz_title": null,
+      "weekly_quiz": null,
+      "content_source": "module_level_only"
+    },
+    {
+      "week_number": 12,
+      "title": "Gas Tungsten Arc Welding (GTAW/TIG) — Week 12",
+      "module_number": 6,
+      "weekly_focus_explicit": false,
+      "quiz_title": null,
+      "weekly_quiz": null,
+      "content_source": "module_level_only"
+    },
+    {
+      "week_number": 13,
+      "title": "Flux-Cored Arc Welding (FCAW) — Week 13",
+      "module_number": 7,
+      "weekly_focus_explicit": false,
+      "quiz_title": null,
+      "weekly_quiz": null,
+      "content_source": "module_level_only"
+    },
+    {
+      "week_number": 14,
+      "title": "Flux-Cored Arc Welding (FCAW) — Week 14",
+      "module_number": 7,
+      "weekly_focus_explicit": false,
+      "quiz_title": null,
+      "weekly_quiz": null,
+      "content_source": "module_level_only"
+    },
+    {
+      "week_number": 15,
+      "title": "Oxy-Fuel Cutting and Plasma Cutting — Week 15",
+      "module_number": 8,
+      "weekly_focus_explicit": false,
+      "quiz_title": null,
+      "weekly_quiz": null,
+      "content_source": "module_level_only"
+    },
+    {
+      "week_number": 16,
+      "title": "Oxy-Fuel Cutting and Plasma Cutting — Week 16",
+      "module_number": 8,
+      "weekly_focus_explicit": false,
+      "quiz_title": null,
+      "weekly_quiz": null,
+      "content_source": "module_level_only"
+    },
+    {
+      "week_number": 17,
+      "title": "Welding Inspection and Quality Control — Week 17",
+      "module_number": 9,
+      "weekly_focus_explicit": false,
+      "quiz_title": null,
+      "weekly_quiz": null,
+      "content_source": "module_level_only"
+    },
+    {
+      "week_number": 18,
+      "title": "Welding Inspection and Quality Control — Week 18",
+      "module_number": 9,
+      "weekly_focus_explicit": false,
+      "quiz_title": null,
+      "weekly_quiz": null,
+      "content_source": "module_level_only"
+    },
+    {
+      "week_number": 19,
+      "title": "Fabrication and Structural Welding — Week 19",
+      "module_number": 10,
+      "weekly_focus_explicit": false,
+      "quiz_title": null,
+      "weekly_quiz": null,
+      "content_source": "module_level_only"
+    },
+    {
+      "week_number": 20,
+      "title": "Fabrication and Structural Welding — Week 20",
+      "module_number": 10,
+      "weekly_focus_explicit": false,
+      "quiz_title": null,
+      "weekly_quiz": null,
+      "content_source": "module_level_only"
+    },
+    {
+      "week_number": 21,
+      "title": "Professional Skills and Welding Career Readiness — Week 21",
+      "module_number": 11,
+      "weekly_focus_explicit": false,
+      "quiz_title": null,
+      "weekly_quiz": null,
+      "content_source": "module_level_only"
+    },
+    {
+      "week_number": 22,
+      "title": "Professional Skills and Welding Career Readiness — Week 22",
+      "module_number": 11,
+      "weekly_focus_explicit": false,
+      "quiz_title": null,
+      "weekly_quiz": null,
+      "content_source": "module_level_only"
+    },
+    {
+      "week_number": 23,
+      "title": "National Welding Certification Review — Week 23",
+      "module_number": 12,
+      "weekly_focus_explicit": false,
+      "quiz_title": null,
+      "weekly_quiz": null,
+      "content_source": "module_level_only"
+    },
+    {
+      "week_number": 24,
+      "title": "National Welding Certification Review — Week 24",
+      "module_number": 12,
+      "weekly_focus_explicit": false,
+      "quiz_title": null,
+      "weekly_quiz": null,
+      "content_source": "module_level_only"
+    }
+  ],
+  "milestones": [
+    "Midterm Examination",
+    "Capstone Project",
+    "Final Certification Readiness Examination",
+    "Midterm Assessment (Week 12)",
+    "Final Certification Readiness Assessment (Week 24)",
+    "Successfully complete the capstone fabrication project.",
+    "Pass the midterm examination.",
+    "Achieve at least 85% on the final certification readiness assessment."
+  ],
+  "assessment_policy_source_lines": [
+    "Through interactive instruction, virtual welding laboratories, welding simulations, AI-powered coaching, quizzes, module tests, and comprehensive practice examinations, students develop the competencies required to safely perform welding operations, interpret welding blueprints, inspect weld quality, troubleshoot defects, and enter the welding workforce with confidence.",
+    "Weekly Quiz",
+    "Weekly Module Test",
+    "Module Test",
+    "Module Test",
+    "Module Test",
+    "Module Test",
+    "Module Test",
+    "Passing Score: 80%",
+    "Module Test",
+    "Module Test",
+    "Module Test",
+    "Module Test",
+    "Module Test",
+    "Final Certification Readiness Examination",
+    "Passing Score: 85%",
+    "Weekly Assessment System",
+    "Module Test",
+    "Midterm Assessment (Week 12)",
+    "Passing Score: 80%",
+    "Final Certification Readiness Assessment (Week 24)",
+    "Passing Score: 85%",
+    "Program Completion Requirements",
+    "Successfully complete all quizzes and module tests.",
+    "Achieve at least 85% on the final certification readiness assessment."
+  ],
+  "source_file": "Welding Technology License - Certification Preparation Proram 9-25-26.docx",
+  "source_document_text": [
+    "Welding Technology Certification Preparation Program",
+    "24-Week Online Welding Technology Program",
+    "Learn. Weld. Inspect. Certify.",
+    "Program Summary",
+    "The Welding Technology Certification Preparation Program is a comprehensive 24-week online workforce development course designed to prepare students for careers in welding and metal fabrication while equipping them with the technical knowledge and practical skills needed to successfully complete nationally recognized welding certification examinations.",
+    "The curriculum aligns with industry expectations and prepares students for certifications and assessments offered through organizations such as:",
+    "American Welding Society (AWS) Certified Welder (CW) Program",
+    "AWS Certified Welding Inspector (Foundational Knowledge)",
+    "NCCER Welding Levels 1–4",
+    "American Society of Mechanical Engineers (ASME) Welding Standards",
+    "Employer and apprenticeship welding qualification tests",
+    "Through interactive instruction, virtual welding laboratories, welding simulations, AI-powered coaching, quizzes, module tests, and comprehensive practice examinations, students develop the competencies required to safely perform welding operations, interpret welding blueprints, inspect weld quality, troubleshoot defects, and enter the welding workforce with confidence.",
+    "Program Learning Outcomes",
+    "Upon successful completion of this program, students will be able to:",
+    "Demonstrate safe welding practices and OSHA compliance.",
+    "Identify welding tools, equipment, and personal protective equipment (PPE).",
+    "Explain the principles of metallurgy and metal fabrication.",
+    "Read and interpret welding symbols, blueprints, and fabrication drawings.",
+    "Perform Shielded Metal Arc Welding (SMAW), Gas Metal Arc Welding (GMAW/MIG), Gas Tungsten Arc Welding (GTAW/TIG), and Flux-Cored Arc Welding (FCAW) concepts.",
+    "Prepare, weld, inspect, and troubleshoot welded joints.",
+    "Understand welding codes, quality standards, and inspection procedures.",
+    "Perform basic cutting processes using oxy-fuel and plasma equipment.",
+    "Apply mathematics used in welding fabrication and layout.",
+    "Prepare for national welding certification examinations.",
+    "Program Structure",
+    "Program Length: 24 Weeks",
+    "Delivery Format: Online, Hybrid, or Instructor-Led",
+    "Weekly Commitment: 6–8 Hours",
+    "Instructional Modules: 12 (2 Weeks Each)",
+    "Required Mastery: 80%",
+    "Weekly Learning Model",
+    "Each week includes:",
+    "Instructor Overview",
+    "Weekly Learning Objectives",
+    "Welding Vocabulary",
+    "Interactive Lessons",
+    "Lucid Prep Branded Video Library for each Specific Module (Demonstration Videos)",
+    "Virtual Welding Simulation",
+    "Guided Practice Activities",
+    "AI Instructor Support",
+    "AI Welding Virtual Assistant",
+    "Weekly Quiz",
+    "Weekly Module Test",
+    "Reflection Journal",
+    "AI Instructor",
+    "The AI Instructor serves as a personalized welding coach by:",
+    "Explaining welding theory and procedures.",
+    "Demonstrating proper welding techniques.",
+    "Reviewing welding calculations and measurements.",
+    "Providing step-by-step troubleshooting guidance.",
+    "Offering individualized feedback on assignments.",
+    "Monitoring student progress.",
+    "Creating adaptive review lessons.",
+    "Preparing students for certification examinations.",
+    "Recommending additional practice based on assessment results.",
+    "AI Welding Assistant Bot",
+    "The AI Welding Bot is available 24/7 and assists students by:",
+    "Answering welding questions.",
+    "Explaining welding terminology.",
+    "Reviewing welding symbols.",
+    "Assisting with blueprint interpretation.",
+    "Creating flashcards.",
+    "Generating additional practice questions.",
+    "Troubleshooting weld defects.",
+    "Recommending welding procedures.",
+    "Providing certification exam tips.",
+    "Developing personalized study plans.",
+    "Module 1 (Weeks 1–2)",
+    "Introduction to Welding Technology",
+    "Topics",
+    "Welding Industry Overview",
+    "Career Opportunities",
+    "OSHA Safety Standards",
+    "PPE",
+    "Welding Shop Safety",
+    "Welding Equipment",
+    "Welding Ethics",
+    "Introduction to Welding Processes",
+    "Virtual Lab",
+    "Safety Inspection and Tool Identification",
+    "Quiz",
+    "10 Questions",
+    "Module Test",
+    "25 Questions",
+    "Module 2 (Weeks 3–4)",
+    "Welding Mathematics and Blueprint Reading",
+    "Topics",
+    "Fractions and Decimals",
+    "Measurement Systems",
+    "Geometry",
+    "Welding Calculations",
+    "Blueprint Reading",
+    "Welding Symbols",
+    "Fabrication Drawings",
+    "Layout Procedures",
+    "Virtual Lab",
+    "Blueprint Interpretation Exercise",
+    "Quiz",
+    "15 Questions",
+    "Module Test",
+    "30 Questions",
+    "Module 3 (Weeks 5–6)",
+    "Welding Metallurgy",
+    "Topics",
+    "Ferrous Metals",
+    "Nonferrous Metals",
+    "Steel Classification",
+    "Heat Treatment",
+    "Metal Properties",
+    "Thermal Expansion",
+    "Distortion",
+    "Weldability",
+    "Virtual Lab",
+    "Metal Identification",
+    "Quiz",
+    "15 Questions",
+    "Module Test",
+    "35 Questions",
+    "Module 4 (Weeks 7–8)",
+    "Shielded Metal Arc Welding (SMAW)",
+    "Topics",
+    "Equipment Setup",
+    "Electrodes",
+    "Arc Characteristics",
+    "Weld Positions",
+    "Joint Preparation",
+    "Fillet Welds",
+    "Groove Welds",
+    "Weld Defects",
+    "Virtual Welding Lab",
+    "Stick Welding Simulation",
+    "Quiz",
+    "15 Questions",
+    "Module Test",
+    "35 Questions",
+    "Module 5 (Weeks 9–10)",
+    "Gas Metal Arc Welding (GMAW/MIG)",
+    "Topics",
+    "MIG Equipment",
+    "Shielding Gases",
+    "Wire Feed Systems",
+    "Transfer Modes",
+    "Joint Design",
+    "Welding Parameters",
+    "Troubleshooting",
+    "Virtual Welding Lab",
+    "MIG Welding Simulator",
+    "Quiz",
+    "15 Questions",
+    "Module Test",
+    "35 Questions",
+    "Module 6 (Weeks 11–12)",
+    "Gas Tungsten Arc Welding (GTAW/TIG)",
+    "Topics",
+    "TIG Equipment",
+    "Tungsten Electrodes",
+    "Shielding Gases",
+    "Filler Rods",
+    "Precision Welding",
+    "Aluminum Welding",
+    "Stainless Steel Welding",
+    "Virtual Lab",
+    "TIG Welding Simulation",
+    "Midterm Examination",
+    "100 Questions",
+    "Passing Score: 80%",
+    "Module 7 (Weeks 13–14)",
+    "Flux-Cored Arc Welding (FCAW)",
+    "Topics",
+    "FCAW Equipment",
+    "Wire Selection",
+    "Shielding Methods",
+    "Productivity",
+    "Weld Quality",
+    "Common Applications",
+    "Virtual Lab",
+    "Flux-Core Welding Simulation",
+    "Quiz",
+    "15 Questions",
+    "Module Test",
+    "35 Questions",
+    "Module 8 (Weeks 15–16)",
+    "Oxy-Fuel Cutting and Plasma Cutting",
+    "Topics",
+    "Oxy-Fuel Equipment",
+    "Plasma Arc Cutting",
+    "Torch Setup",
+    "Flame Adjustment",
+    "Cutting Safety",
+    "Metal Preparation",
+    "Equipment Maintenance",
+    "Virtual Lab",
+    "Thermal Cutting Operations",
+    "Quiz",
+    "15 Questions",
+    "Module Test",
+    "35 Questions",
+    "Module 9 (Weeks 17–18)",
+    "Welding Inspection and Quality Control",
+    "Topics",
+    "Visual Inspection",
+    "Weld Defects",
+    "Destructive Testing",
+    "Nondestructive Testing (NDT)",
+    "Welding Codes",
+    "AWS Standards",
+    "Quality Assurance",
+    "Documentation",
+    "Virtual Lab",
+    "Weld Inspection Simulation",
+    "Quiz",
+    "15 Questions",
+    "Module Test",
+    "35 Questions",
+    "Module 10 (Weeks 19–20)",
+    "Fabrication and Structural Welding",
+    "Topics",
+    "Structural Steel",
+    "Pipe Welding Fundamentals",
+    "Fabrication Techniques",
+    "Welding Fixtures",
+    "Fit-Up Procedures",
+    "Distortion Control",
+    "Welding Sequencing",
+    "Virtual Lab",
+    "Structural Fabrication Project",
+    "Quiz",
+    "15 Questions",
+    "Module Test",
+    "35 Questions",
+    "Module 11 (Weeks 21–22)",
+    "Professional Skills and Welding Career Readiness",
+    "Topics",
+    "Communication Skills",
+    "Teamwork",
+    "Work Orders",
+    "Estimating Materials",
+    "Project Planning",
+    "Resume Development",
+    "Interview Preparation",
+    "Professional Ethics",
+    "Apprenticeships",
+    "Entrepreneurship",
+    "Capstone Project",
+    "Students develop a complete welding fabrication project that includes:",
+    "Blueprint interpretation",
+    "Material selection",
+    "Weld procedure selection",
+    "Equipment list",
+    "Safety plan",
+    "Fabrication sequence",
+    "Weld inspection checklist",
+    "Cost estimate",
+    "Final presentation",
+    "Quiz",
+    "15 Questions",
+    "Module Test",
+    "35 Questions",
+    "Module 12 (Weeks 23–24)",
+    "National Welding Certification Review",
+    "Topics",
+    "Welding Safety Review",
+    "Blueprint Review",
+    "Metallurgy Review",
+    "SMAW Review",
+    "GMAW Review",
+    "GTAW Review",
+    "FCAW Review",
+    "Cutting Processes Review",
+    "Welding Inspection Review",
+    "Welding Mathematics Review",
+    "Certification Exam Strategies",
+    "Time Management",
+    "Practice Activities",
+    "Comprehensive Review Sessions",
+    "AI Tutoring",
+    "Timed Practice Exams",
+    "Weak Area Remediation",
+    "Personalized Study Plans",
+    "Final Certification Readiness Examination",
+    "150 Questions",
+    "Passing Score: 85%",
+    "Weekly Assessment System",
+    "Weekly Knowledge Quiz",
+    "Each week includes:",
+    "10–15 Questions",
+    "Immediate Feedback",
+    "Unlimited Attempts",
+    "AI Explanations",
+    "Vocabulary Reinforcement",
+    "Module Test",
+    "Each module concludes with:",
+    "25–35 Questions",
+    "Welding Procedure Questions",
+    "Safety Scenarios",
+    "Blueprint Interpretation",
+    "Equipment Identification",
+    "Weld Defect Analysis",
+    "Welding Calculations",
+    "Students must achieve 80% mastery before advancing.",
+    "Midterm Assessment (Week 12)",
+    "100 Questions",
+    "Content Includes:",
+    "Welding Safety",
+    "Blueprint Reading",
+    "Welding Mathematics",
+    "Metallurgy",
+    "SMAW",
+    "GMAW",
+    "GTAW",
+    "Passing Score: 80%",
+    "Final Certification Readiness Assessment (Week 24)",
+    "150 Questions",
+    "Includes:",
+    "Multiple Choice",
+    "Welding Symbols",
+    "Blueprint Interpretation",
+    "Equipment Identification",
+    "Welding Procedure Scenarios",
+    "Weld Defect Diagnosis",
+    "Inspection Reports",
+    "Safety Compliance",
+    "Fabrication Planning",
+    "Welding Codes",
+    "Passing Score: 85%",
+    "Virtual Welding Labs",
+    "Students complete immersive simulations including:",
+    "Welding Shop Safety Inspection",
+    "Blueprint Interpretation",
+    "Joint Preparation",
+    "SMAW Welding",
+    "GMAW Welding",
+    "GTAW Welding",
+    "FCAW Welding",
+    "Oxy-Fuel Cutting",
+    "Plasma Cutting",
+    "Weld Inspection",
+    "Weld Defect Analysis",
+    "Structural Fabrication",
+    "Welding Procedure Qualification",
+    "Preventive Equipment Maintenance",
+    "Student Resources",
+    "Students receive access to:",
+    "Welding Glossary (500+ Technical Terms)",
+    "Welding Symbol Guide",
+    "Blueprint Reading Handbook",
+    "Welding Mathematics Reference",
+    "AWS Welding Code Overview",
+    "Welding Procedure Specification (WPS) Samples",
+    "Inspection Checklists",
+    "Interactive Flashcards",
+    "Practice Question Bank (1,500+ Questions)",
+    "Virtual Welding Lab Manual",
+    "AI Instructor",
+    "AI Welding Assistant",
+    "Certification Readiness Dashboard",
+    "Personalized Study Plan",
+    "Career Pathways",
+    "Successful completion prepares students for entry-level positions such as:",
+    "Welder",
+    "Structural Welder",
+    "Pipe Welder",
+    "MIG Welder",
+    "TIG Welder",
+    "Fabrication Technician",
+    "Metal Fabricator",
+    "Maintenance Welder",
+    "Welding Apprentice",
+    "Manufacturing Technician",
+    "Shipbuilding Welder",
+    "Aerospace Welding Technician",
+    "Construction Welder",
+    "Program Completion Requirements",
+    "To successfully complete the program, students must:",
+    "Complete all 12 instructional modules.",
+    "Successfully complete all quizzes and module tests.",
+    "Earn an overall course average of 80% or higher.",
+    "Complete all virtual welding laboratory activities.",
+    "Successfully complete the capstone fabrication project.",
+    "Pass the midterm examination.",
+    "Achieve at least 85% on the final certification readiness assessment.",
+    "Upon successful completion, students receive a Certificate of Completion and a Welding Certification Readiness Report that identifies technical strengths, areas for improvement, and recommended next steps toward AWS, NCCER, or other nationally recognized welding certifications.",
+    "Program Success Formula",
+    "Learn → Practice → Simulate → Weld → Inspect → Assess → Receive AI Feedback → Master → Certify",
+    "By integrating industry-aligned instruction, virtual welding simulations, blueprint interpretation, adaptive AI tutoring, continuous assessment, and certification-focused review, this 24-week program equips students with the technical knowledge, practical problem-solving skills, safety awareness, and professional confidence needed to pursue nationally recognized welding certifications and begin successful careers in the welding and metal fabrication industry."
+  ],
+  "source_tables": [],
+  "subject": "welding",
+  "recommended_grade_min": null,
+  "recommended_grade_max": null,
+  "final_assessment": {
+    "source_descriptions": [
+      "Midterm Examination",
+      "Capstone Project",
+      "Final Certification Readiness Examination",
+      "Midterm Assessment (Week 12)",
+      "Final Certification Readiness Assessment (Week 24)",
+      "Successfully complete the capstone fabrication project.",
+      "Pass the midterm examination.",
+      "Achieve at least 85% on the final certification readiness assessment."
+    ],
+    "assessment_policy_source_lines": [
+      "Through interactive instruction, virtual welding laboratories, welding simulations, AI-powered coaching, quizzes, module tests, and comprehensive practice examinations, students develop the competencies required to safely perform welding operations, interpret welding blueprints, inspect weld quality, troubleshoot defects, and enter the welding workforce with confidence.",
+      "Weekly Quiz",
+      "Weekly Module Test",
+      "Module Test",
+      "Module Test",
+      "Module Test",
+      "Module Test",
+      "Module Test",
+      "Passing Score: 80%",
+      "Module Test",
+      "Module Test",
+      "Module Test",
+      "Module Test",
+      "Module Test",
+      "Final Certification Readiness Examination",
+      "Passing Score: 85%",
+      "Weekly Assessment System",
+      "Module Test",
+      "Midterm Assessment (Week 12)",
+      "Passing Score: 80%",
+      "Final Certification Readiness Assessment (Week 24)",
+      "Passing Score: 85%",
+      "Program Completion Requirements",
+      "Successfully complete all quizzes and module tests.",
+      "Achieve at least 85% on the final certification readiness assessment."
+    ]
+  },
+  "schema_version": "1.0.0",
+  "midterm_exam": null,
+  "final_exam": null,
+  "content_status": "fully_authored"
+}

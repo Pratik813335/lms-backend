@@ -379,6 +379,13 @@ describe('Bug fixes: auth, staff delete, grade/role sync, name validation', () =
       .set('Authorization', `Bearer ${token}`)
       .expect(200);
 
+    process.env.LESSON_MIN_STUDY_SECONDS = '0';
+    for (const step of ['start', 'study']) {
+      await client
+        .post(`/lessons/${lessonId}/${step}`)
+        .set('Authorization', `Bearer ${token}`)
+        .expect(200);
+    }
     const complete = await client
       .post(`/lessons/${lessonId}/complete`)
       .set('Authorization', `Bearer ${token}`)

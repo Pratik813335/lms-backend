@@ -115,6 +115,13 @@ describe('Phase 3: Certificates, Writing Lab, AI Tutor & Compliance (Acceptance)
       .set('Authorization', `Bearer ${studentToken}`)
       .expect(200);
 
+    process.env.LESSON_MIN_STUDY_SECONDS = '0';
+    for (const step of ['start', 'study']) {
+      await client
+        .post(`/lessons/${lessonId}/${step}`)
+        .set('Authorization', `Bearer ${studentToken}`)
+        .expect(200);
+    }
     // Complete lesson so course progress reaches 100%
     await client
       .post(`/lessons/${lessonId}/complete`)

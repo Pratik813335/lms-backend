@@ -28,6 +28,7 @@ import { CourseService } from '../services/course.service';
 import { JWTService } from '../services/jwt-service';
 import { RbacService } from '../services/rbac.service';
 import { formatSuccessResponse } from '../utils/response.util';
+import { assertUuid } from '../utils/uuid.util';
 
 export class CourseController {
   constructor(
@@ -228,6 +229,7 @@ export class CourseController {
 
   @get('/courses/{id}')
   async getCourseById(@param.path.string('id') id: string) {
+    assertUuid(id, 'course id');
     const course = await this.courseRepo.findOne({
       where: { id, isDeleted: false },
       include: [
@@ -749,6 +751,69 @@ export class CourseController {
     const userId = (currentUser as any).id || (currentUser as any).userId;
     const result = await this.courseService.unenrollStudent(userId, courseId);
     return formatSuccessResponse(result, 'Successfully dropped course');
+  }
+
+  private studentUserId(currentUser: UserProfile) {
+    this.rbacService.validateRole(currentUser as any, [
+      'student_junior',
+      'student_senior',
+      'open_learner',
+      'admin',
+    ]);
+    return (currentUser as any).id || (currentUser as any).userId;
+  }
+
+  @authenticate('jwt')
+  @get('/lessons/{id}/progress')
+  async getLessonProgress(
+    @param.path.string('id') lessonId: string,
+    @inject(SecurityBindings.USER) currentUser: UserProfile,
+  ) {
+    const result = await this.courseService.getLessonTracker(this.studentUserId(currentUser), lessonId);
+    return formatSuccessResponse(result, 'Lesson progress retrieved');
+  }
+
+  @authenticate('jwt')
+  @post('/lessons/{id}/start')
+  async startLesson(
+    @param.path.string('id') lessonId: string,
+    @inject(SecurityBindings.USER) currentUser: UserProfile,
+  ) {
+    const result = await this.courseService.startLesson(this.studentUserId(currentUser), lessonId);
+    return formatSuccessResponse(result, 'Lesson started');
+  }
+
+  @authenticate('jwt')
+  @post('/lessons/{id}/study')
+  async markLessonStudied(
+    @param.path.string('id') lessonId: string,
+    @inject(SecurityBindings.USER) currentUser: UserProfile,
+  ) {
+    const result = await this.courseService.markLessonStudied(this.studentUserId(currentUser), lessonId);
+    return formatSuccessResponse(result, 'Lesson marked as studied');
+  }
+
+  @authenticate('jwt')
+  @post('/lessons/{id}/homework')
+  async submitLessonHomework(
+    @param.path.string('id') lessonId: string,
+    @requestBody({
+      required: true,
+      content: {
+        'application/json': {
+          schema: {type: 'object', required: ['answer'], properties: {answer: {type: 'string'}}},
+        },
+      },
+    })
+    body: {answer: string},
+    @inject(SecurityBindings.USER) currentUser: UserProfile,
+  ) {
+    const result = await this.courseService.submitLessonHomework(
+      this.studentUserId(currentUser),
+      lessonId,
+      body.answer,
+    );
+    return formatSuccessResponse(result, 'Homework submitted');
   }
 
   @authenticate('jwt')
