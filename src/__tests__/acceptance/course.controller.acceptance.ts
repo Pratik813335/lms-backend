@@ -215,6 +215,41 @@ describe('Week 2 Course Catalog, Syllabus & Enrollment Engine (Acceptance)', () 
     expect(res.body.data.message).to.containEql('enrolled');
   });
 
+  it('POST /lessons/{id}/complete is rejected until the lesson is started and studied', async () => {
+    const res = await client
+      .post(`/lessons/${createdLessonId}/complete`)
+      .set('Authorization', `Bearer ${studentToken}`)
+      .send({})
+      .expect(422);
+    expect(res.body.error.code).to.equal('LESSON_REQUIREMENTS_NOT_MET');
+  });
+
+  it('POST /lessons/{id}/study is rejected before the lesson is started', async () => {
+    await client
+      .post(`/lessons/${createdLessonId}/study`)
+      .set('Authorization', `Bearer ${studentToken}`)
+      .send({})
+      .expect(409);
+  });
+
+  it('start → study tracks the lesson stage', async () => {
+    process.env.LESSON_MIN_STUDY_SECONDS = '0';
+    const started = await client
+      .post(`/lessons/${createdLessonId}/start`)
+      .set('Authorization', `Bearer ${studentToken}`)
+      .send({})
+      .expect(200);
+    expect(started.body.data.stage).to.equal('studying');
+
+    const studied = await client
+      .post(`/lessons/${createdLessonId}/study`)
+      .set('Authorization', `Bearer ${studentToken}`)
+      .send({})
+      .expect(200);
+    expect(studied.body.data.stage).to.equal('ready_to_complete');
+    expect(studied.body.data.canComplete).to.be.true();
+  });
+
   it('POST /lessons/{id}/complete completes lesson, updates progress rate & awards XP', async () => {
     const res = await client
       .post(`/lessons/${createdLessonId}/complete`)

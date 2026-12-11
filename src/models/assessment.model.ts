@@ -51,6 +51,20 @@ export class Assessment extends Entity {
   )
   moduleId?: string;
 
+  /**
+   * Optional: when set, this quiz/assessment must be passed before the
+   * lesson can be completed. Without lessonId it gates the module (moduleId)
+   * or the whole course (neither set).
+   */
+  @property({
+    type: 'string',
+    postgresql: {
+      columnName: 'lesson_id',
+      dataType: 'uuid',
+    },
+  })
+  lessonId?: string;
+
   @belongsTo(
     () => GradeLevels,
     {name: 'gradeLevel'},

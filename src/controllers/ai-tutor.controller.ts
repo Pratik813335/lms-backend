@@ -1,6 +1,6 @@
 import {authenticate} from '@loopback/authentication';
 import {inject} from '@loopback/core';
-import {post, requestBody} from '@loopback/rest';
+import {post, requestBody, RestBindings, Request} from '@loopback/rest';
 import {SecurityBindings} from '@loopback/security';
 import {AiTutorChatPayload, AiTutorService} from '../services';
 import {LmsUserProfile} from '../types';
@@ -10,6 +10,8 @@ export class AiTutorController {
   constructor(
     @inject('services.aiTutor')
     public aiTutorService: AiTutorService,
+    @inject(RestBindings.Http.REQUEST)
+    private request: Request,
   ) {}
 
   /**
@@ -49,7 +51,11 @@ export class AiTutorController {
     })
     body: AiTutorChatPayload,
   ) {
-    const result = await this.aiTutorService.getTutorReply(currentUser.id, body);
+    const result = await this.aiTutorService.getTutorReply(
+      currentUser.id,
+      body,
+      this.request.headers.authorization,
+    );
     return formatSuccessResponse(result, 'AI Tutor response generated successfully');
   }
 }

@@ -14,10 +14,11 @@ import {
   AssessmentSubmissionRepository,
   CourseRepository,
   EnrollmentRepository,
+  LessonRepository,
   ModuleRepository,
   QuestionRepository,
 } from '../repositories';
-import {AssessmentService, RbacService} from '../services';
+import {AssessmentService, CourseService, RbacService} from '../services';
 import {LmsUserProfile} from '../types';
 import {formatSuccessResponse} from '../utils';
 
@@ -33,12 +34,16 @@ export class AssessmentController {
     public courseRepo: CourseRepository,
     @repository(ModuleRepository)
     public moduleRepo: ModuleRepository,
+    @repository(LessonRepository)
+    public lessonRepo: LessonRepository,
     @repository(EnrollmentRepository)
     public enrollmentRepo: EnrollmentRepository,
     @inject('services.assessment')
     public assessmentService: AssessmentService,
     @inject('services.rbac')
     public rbacService: RbacService,
+    @inject('services.course')
+    public courseService: CourseService,
   ) {}
 
   /**
@@ -60,6 +65,7 @@ export class AssessmentController {
               title: {type: 'string'},
               type: {type: 'string'},
               moduleId: {type: 'string'},
+              lessonId: {type: 'string'},
               description: {type: 'string'},
               passingPercentage: {type: 'number'},
               timeLimitMinutes: {type: 'number'},
@@ -89,6 +95,7 @@ export class AssessmentController {
       title: string;
       type: string;
       moduleId?: string;
+      lessonId?: string;
       description?: string;
       passingPercentage?: number;
       timeLimitMinutes?: number;
@@ -114,9 +121,19 @@ export class AssessmentController {
       }
     }
 
+    if (body.lessonId) {
+      const lessonOk = await this.lessonRepo.findOne({
+        where: {id: body.lessonId, courseId, isActive: true, isDeleted: false},
+      });
+      if (!lessonOk) {
+        throw new HttpErrors.BadRequest(`Lesson '${body.lessonId}' does not belong to course '${courseId}'.`);
+      }
+    }
+
     const assessment = await this.assessmentRepo.create({
       courseId,
       moduleId: body.moduleId,
+      lessonId: body.lessonId,
       title: body.title,
       type: body.type,
       description: body.description,
@@ -220,7 +237,18 @@ export class AssessmentController {
     body: {answers: Record<string, string>},
   ) {
     const result = await this.assessmentService.submitAndGrade(currentUser.id, id, body);
-    return formatSuccessResponse(result, 'Assessment submitted and graded successfully');
+    // A passed module/final assessment may be the last gate on the course.
+    let courseProgress = null;
+    if (result.isPassed) {
+      const a = await this.assessmentRepo.findById(id);
+      if (a.courseId && !a.lessonId) {
+        courseProgress = await this.courseService.syncCourseCompletion(currentUser.id, a.courseId);
+      }
+    }
+    return formatSuccessResponse(
+      {...result, courseProgress},
+      'Assessment submitted and graded successfully',
+    );
   }
 
   /**
@@ -245,35 +273,35 @@ export class AssessmentController {
     @inject(SecurityBindings.USER) currentUser: LmsUserProfile,
     @param.query.string('status') status?: string, // 'pending' | 'completed'
   ) {
-    // 1. Find all courses student is enrolled in
+    // 1. Only enrolled courses that are still in progress
     const enrollments = await this.enrollmentRepo.find({
       where: {usersId: currentUser.id, isDeleted: false},
       include: ['course'],
     });
-
+    const activeEnrollments = enrollments.filter(
+      e => e.status !== 'completed' && e.status !== 'dropped' && (e as any).course?.isDeleted !== true,
+    );
     const enrolledCourseIds = enrollments.map(e => e.courseId);
     if (enrolledCourseIds.length === 0) {
       return formatSuccessResponse({pending: [], completed: []}, 'Student assessments retrieved');
     }
 
-    // 2. Fetch all assessments for those courses
+    // 2. Questions count + past attempts (completed list = attempt history)
     const allAssessments: any[] = await this.assessmentRepo.find({
       where: {courseId: {inq: enrolledCourseIds}, isActive: true, isDeleted: false},
       include: ['course', 'questions'],
     });
-
-    // 3. Fetch student submissions
+    const byId = new Map(allAssessments.map(a => [a.id, a]));
     const submissions = await this.submissionRepo.find({
       where: {usersId: currentUser.id, isDeleted: false},
+      order: ['submittedAt DESC'],
     });
-    const submissionMap = new Map(submissions.map(s => [s.assessmentId, s]));
+    const latestSub = new Map<string, (typeof submissions)[number]>();
+    for (const sub of submissions) if (!latestSub.has(sub.assessmentId)) latestSub.set(sub.assessmentId, sub);
 
-    const pending: any[] = [];
-    const completed: any[] = [];
-
-    for (const a of allAssessments) {
-      const sub = submissionMap.get(a.id!);
-      const item = {
+    const toItem = (a: any, extra: Record<string, unknown> = {}) => {
+      const sub = latestSub.get(a.id);
+      return {
         id: a.id,
         courseId: a.courseId,
         courseTitle: a.course?.title || 'Course',
@@ -286,14 +314,34 @@ export class AssessmentController {
         isPassed: sub ? sub.isPassed : null,
         submittedAt: sub ? sub.submittedAt : null,
         status: sub ? 'completed' : 'pending',
+        ...extra,
       };
+    };
 
-      if (sub) {
-        completed.push(item);
-      } else {
-        pending.push(item);
+    // 3. Pending = not yet passed, in the current module of an in-progress course
+    const pending: any[] = [];
+    for (const e of activeEnrollments) {
+      const scoped = await this.courseService.getPendingAssessmentsForCourse(currentUser.id, e.courseId);
+      for (const p of scoped) {
+        const a = byId.get(p.id);
+        if (!a || (a.questions?.length ?? 0) === 0) continue;
+        pending.push(
+          toItem(a, {
+            status: 'pending',
+            scope: p.scope,
+            available: p.available,
+            moduleTitle: p.moduleTitle ?? null,
+            lessonTitle: p.lessonTitle ?? null,
+            attempted: p.attempted,
+            bestScore: p.bestScore,
+          }),
+        );
       }
     }
+    const pendingIds = new Set(pending.map(p => p.id));
+    const completed = allAssessments
+      .filter(a => latestSub.has(a.id) && !pendingIds.has(a.id))
+      .map(a => toItem(a));
 
     if (status === 'pending') {
       return formatSuccessResponse(pending, 'Pending assessments retrieved');

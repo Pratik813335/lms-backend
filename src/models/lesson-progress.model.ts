@@ -60,13 +60,27 @@ export class LessonProgress extends Entity {
 
   @property({
     type: 'boolean',
-    default: true,
+    default: false,
   })
   isCompleted?: boolean;
 
+  /** When the student opened/started the lesson. */
+  @property({type: 'date'})
+  startedAt?: Date;
+
+  /** When the student finished studying the lesson material (min. study time enforced server-side). */
+  @property({type: 'date'})
+  studiedAt?: Date;
+
+  /** Homework answer submitted for this lesson. */
+  @property({type: 'string', postgresql: {dataType: 'text'}})
+  homeworkText?: string;
+
+  @property({type: 'date'})
+  homeworkSubmittedAt?: Date;
+
   @property({
     type: 'date',
-    defaultFn: 'now',
   })
   completedAt?: Date;
 
