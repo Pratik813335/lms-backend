@@ -65,6 +65,23 @@ describe('Media & File Upload Controller (Acceptance)', () => {
     expect(res.body.data.fileOriginalName).to.equal('sample_lecture.mp4');
   });
 
+  it('GET /files/{filename} supports byte ranges for video seeking', async () => {
+    const fileSize = Buffer.byteLength('console.log("Mock video lesson or pdf buffer content");');
+    await client
+      .get(`/files/${uploadedFilename}`)
+      .set('Range', 'bytes=0-9')
+      .expect(206)
+      .expect('Content-Range', `bytes 0-9/${fileSize}`)
+      .expect('Content-Length', '10');
+  });
+
+  it('GET /files/{filename} rejects ranges beyond the end of the file', async () => {
+    await client
+      .get(`/files/${uploadedFilename}`)
+      .set('Range', 'bytes=99999-')
+      .expect(416);
+  });
+
   it('GET /files/{filename} returns 404 for non-existent file', async () => {
     await client
       .get('/files/non_existent_file_9999.xyz')

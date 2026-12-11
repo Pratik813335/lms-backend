@@ -197,11 +197,14 @@ export class FileUploadController {
     }
 
     const mimeType = mime.lookup(filePath) || 'application/octet-stream';
-    const data = fs.readFileSync(filePath);
     response.setHeader('Content-Type', mimeType);
-    response.setHeader('Accept-Ranges', 'bytes');
-    response.status(200).send(data);
-    return response;
+    // Stream the file and let Express handle byte ranges for video seeking.
+    return new Promise<Response>((resolve, reject) => {
+      response.sendFile(filePath, err => {
+        if (err) reject(err);
+        else resolve(response);
+      });
+    });
   }
 
   @get('/media/{id}')
